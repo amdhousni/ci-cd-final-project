@@ -1,0 +1,141 @@
+---
+# ---------------------------------------------------------------------------
+# Tekton tasks used by the OpenShift Pipeline "oc-pipelines-oc-final"
+# Order of execution: cleanup, git-clone, flake8, nose, buildah, openshift-client
+# ---------------------------------------------------------------------------
+apiVersion: tekton.dev/v1beta1
+kind: Task
+metadata:
+  name: cleanup
+spec:
+  description: >-
+    Cleans up the shared workspace and removes stale build/deploy resources
+    before a new pipeline run starts.
+  workspaces:
+    - name: source
+  steps:
+    - name: clean
+      image: alpine:3.17
+      script: |
+        #!/bin/sh
+        set -e
+        echo "Cleaning up workspace $(workspaces.source.path)"
+        rm -rf "$(workspaces.source.path)"/* "$(workspaces.source.path)"/.[!.]* 2>/dev/null || true
+        echo "Workspace cleaned"
+---
+apiVersion: tekton.dev/v1beta1
+kind: Task
+metadata:
+  name: git-clone
+spec:
+  description: Clones the application repository into the shared workspace.
+  params:
+    - name: url
+      description: Repository to clone
+      type: string
+    - name: revision
+      description: Branch or tag to check out
+      type: string
+      default: main
+  workspaces:
+    - name: output
+  steps:
+    - name: clone
+      image: alpine/git:2.36.2
+      workingDir: $(workspaces.output.path)
+      script: |
+        #!/bin/sh
+        set -e
+        echo "Cloning $(params.url) (revision $(params.revision))"
+        git clone --branch "$(params.revision)" --depth 1 "$(params.url)" .
+        echo "Cloned commit: $(git rev-parse --short HEAD)"
+---
+apiVersion: tekton.dev/v1beta1
+kind: Task
+metadata:
+  name: flake8
+spec:
+  description: Runs static analysis (flake8) on the service and tests.
+  workspaces:
+    - name: source
+  steps:
+    - name: lint
+      image: python:3.9-slim
+      workingDir: $(workspaces.source.path)
+      script: |
+        #!/bin/bash
+        set -e
+        python -m pip install --quiet --upgrade pip
+        pip install --quiet flake8==4.0.1
+        flake8 service tests --count --select=E9,F63,F7,F82 --show-source --statistics
+        flake8 service tests --count --exit-zero --max-complexity=10 --statistics
+---
+apiVersion: tekton.dev/v1beta1
+kind: Task
+metadata:
+  name: nose
+spec:
+  description: Runs the unit tests of the Counter API with nose.
+  workspaces:
+    - name: source
+  steps:
+    - name: nosetests
+      image: python:3.9-slim
+      workingDir: $(workspaces.source.path)
+      script: |
+        #!/bin/bash
+        set -e
+        python -m pip install --quiet --upgrade pip
+        pip install --quiet -r requirements.txt
+        nosetests -v --with-spec --spec-color
+---
+apiVersion: tekton.dev/v1beta1
+kind: Task
+metadata:
+  name: buildah
+spec:
+  description: Builds the container image with Buildah and pushes it to the registry.
+  params:
+    - name: image
+      description: Fully qualified image name to build and push
+      type: string
+  workspaces:
+    - name: source
+  steps:
+    - name: build-and-push
+      image: quay.io/buildah/stable:v1.29.0
+      workingDir: $(workspaces.source.path)
+      securityContext:
+        privileged: true
+      script: |
+        #!/bin/bash
+        set -e
+        buildah bud --format docker --layers -t "$(params.image)" .
+        buildah push "$(params.image)"
+---
+apiVersion: tekton.dev/v1beta1
+kind: Task
+metadata:
+  name: openshift-client
+spec:
+  description: Deploys the application to the OpenShift cluster with oc.
+  params:
+    - name: manifest
+      description: Path of the Kubernetes/OpenShift manifest to apply
+      type: string
+      default: deploy/deployment.yml
+    - name: image
+      description: Image that will be deployed
+      type: string
+  workspaces:
+    - name: source
+  steps:
+    - name: deploy
+      image: quay.io/openshift/origin-cli:4.12
+      workingDir: $(workspaces.source.path)
+      script: |
+        #!/bin/bash
+        set -e
+        oc apply -f "$(params.manifest)"
+        oc set image deployment/counter-api counter-api="$(params.image)" --record
+        oc rollout status deployment/counter-api --timeout=180s
