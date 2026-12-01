@@ -1,0 +1,14 @@
+---
+# PersistentVolumeClaim used as the shared workspace of the pipeline
+# oc-pipelines-oc-final (1 GB, storage class of the Skills Network lab).
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: oc-pipelines-workspace-pvc
+spec:
+  accessModes:
+    - ReadWriteOnce
+  storageClassName: skills-network-learner
+  resources:
+    requests:
+      storage: 1Gi

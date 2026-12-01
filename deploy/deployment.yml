@@ -1,0 +1,65 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: counter-api
+  labels:
+    app: counter-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: counter-api
+  template:
+    metadata:
+      labels:
+        app: counter-api
+    spec:
+      containers:
+        - name: counter-api
+          image: image-registry.openshift-image-registry.svc:5000/sn-labs-amedhousni/counter-api:latest
+          ports:
+            - name: http
+              containerPort: 8000
+          env:
+            - name: PORT
+              value: "8000"
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 15
+            periodSeconds: 20
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: counter-api
+  labels:
+    app: counter-api
+spec:
+  selector:
+    app: counter-api
+  ports:
+    - name: http
+      port: 8000
+      targetPort: 8000
+---
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: counter-api
+  labels:
+    app: counter-api
+spec:
+  to:
+    kind: Service
+    name: counter-api
+  port:
+    targetPort: http

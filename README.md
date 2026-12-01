@@ -57,7 +57,9 @@ The tasks in `.tekton/tasks.yml` are wired into the OpenShift Pipeline
 ```
 .
 ├── .github/workflows/workflow.yml   # GitHub Actions CI pipeline
+├── .tekton/pipeline.yml             # OpenShift Pipeline oc-pipelines-oc-final
 ├── .tekton/tasks.yml                # Tekton tasks for the OpenShift CD pipeline
+├── deploy/                          # PVC, Deployment, Service and Route manifests
 ├── bin/setup.sh                     # Lab environment bootstrap
 ├── service/                         # Flask counter API
 │   ├── __init__.py
