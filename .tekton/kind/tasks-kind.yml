@@ -26,8 +26,9 @@ spec:
       script: |
         #!/bin/bash
         set -e
-        buildah bud --format docker --layers -t "$(params.image)" .
-        buildah push --tls-verify=false "$(params.image)"
+        # The vfs driver avoids overlay-on-overlay failures inside a pod.
+        buildah --storage-driver=vfs bud --format docker --layers -t "$(params.image)" .
+        buildah --storage-driver=vfs push --tls-verify=false "$(params.image)"
 ---
 apiVersion: tekton.dev/v1
 kind: Task
@@ -47,7 +48,7 @@ spec:
     - name: source
   steps:
     - name: deploy
-      image: bitnami/kubectl:1.29
+      image: alpine/k8s:1.29.4
       workingDir: $(workspaces.source.path)
       script: |
         #!/bin/bash

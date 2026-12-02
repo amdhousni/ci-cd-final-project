@@ -1,0 +1,283 @@
+$ tkn pipelinerun logs counter-api-kind-run-spfpj
+[cleanup : clean] Cleaning up workspace /workspace/source
+[cleanup : clean] Workspace cleaned
+
+[git-clone : clone] Cloning https://github.com/amdhousni/ci-cd-final-project.git (revision main)
+[git-clone : clone] Cloning into '.'...
+[git-clone : clone] Cloned commit: 024c74e
+
+[flake8 : lint] WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+[flake8 : lint] WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[flake8 : lint] 0
+[flake8 : lint] service/__init__.py:18:80: E501 line too long (94 > 79 characters)
+[flake8 : lint] service/__init__.py:19:80: E501 line too long (80 > 79 characters)
+[flake8 : lint] service/routes.py:43:80: E501 line too long (83 > 79 characters)
+[flake8 : lint] service/routes.py:57:80: E501 line too long (80 > 79 characters)
+[flake8 : lint] service/routes.py:78:80: E501 line too long (81 > 79 characters)
+[flake8 : lint] service/routes.py:93:80: E501 line too long (81 > 79 characters)
+[flake8 : lint] service/common/log_handlers.py:34:80: E501 line too long (88 > 79 characters)
+[flake8 : lint] service/common/error_handlers.py:35:80: E501 line too long (84 > 79 characters)
+[flake8 : lint] service/common/error_handlers.py:47:80: E501 line too long (86 > 79 characters)
+[flake8 : lint] 9     E501 line too long (94 > 79 characters)
+[flake8 : lint] 9
+
+[nose : nosetests] WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+[nose : nosetests] WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[nose : nosetests] nose.config: INFO: Ignoring files matching ['^\\.', '^_', '^setup\\.py$']
+[nose : nosetests] nose.plugins.cover: INFO: Coverage report will include only packages: ['service']
+[nose : nosetests] 
+[nose : nosetests]  REST API Server Tests 
+[nose : nosetests] [1;32m- It should allow the storefront origin through CORS[1;0m
+[nose : nosetests] [1;32m- It should Create a counter[1;0m
+[nose : nosetests] [1;32m- It should not Create a duplicate counter[1;0m
+[nose : nosetests] [1;32m- It should Delete a counter[1;0m
+[nose : nosetests] [1;32m- It should be healthy[1;0m
+[nose : nosetests] [1;32m- It should call the index call[1;0m
+[nose : nosetests] [1;32m- It should List counters[1;0m
+[nose : nosetests] [1;32m- It should Read a counter[1;0m
+[nose : nosetests] [1;32m- It should return the Talisman security headers[1;0m
+[nose : nosetests] [1;32m- It should Update a counter[1;0m
+[nose : nosetests] [1;32m- It should not Update a missing counter[1;0m
+[nose : nosetests] 
+[nose : nosetests] Name                             Stmts   Miss  Cover   Missing
+[nose : nosetests] --------------------------------------------------------------
+[nose : nosetests] service/__init__.py                 12      0   100%
+[nose : nosetests] service/common/log_handlers.py      11      1    91%   37
+[nose : nosetests] service/common/status.py            45      0   100%
+[nose : nosetests] service/routes.py                   48      0   100%
+[nose : nosetests] --------------------------------------------------------------
+[nose : nosetests] TOTAL                              116      1    99%
+[nose : nosetests] ----------------------------------------------------------------------
+[nose : nosetests] Ran 11 tests in 0.066s
+[nose : nosetests] 
+[nose : nosetests] OK
+[nose : nosetests] 
+
+[buildah : build-and-push] STEP 1/10: FROM python:3.9-slim
+[buildah : build-and-push] Resolved "python" as an alias (/etc/containers/registries.conf.d/000-shortnames.conf)
+[buildah : build-and-push] Trying to pull docker.io/library/python:3.9-slim...
+[buildah : build-and-push] Getting image source signatures
+[buildah : build-and-push] Copying blob sha256:c23f4b50347300e01a1a1da6dd0266adcf8e44671002ad28c2386cb6557943d6
+[buildah : build-and-push] Copying blob sha256:a16e551192670581ec8359c70ab9eebf8f2af5468ffc79b3d4f9ce21b0366f47
+[buildah : build-and-push] Copying blob sha256:ebfe7d4fa0c501a81a5ba6d1e1e2958e4b005d3ce3827b0adb869d47b8c51229
+[buildah : build-and-push] Copying blob sha256:479b8ad8bcc3edbeba82d4959dfbdc65226d5b55df3f36914c68455762bf924c
+[buildah : build-and-push] Copying config sha256:9a63e92e90418ee93a722e8cdc7b3b18a9e052c80de8760887338d1c902644eb
+[buildah : build-and-push] Writing manifest to image destination
+[buildah : build-and-push] Storing signatures
+[buildah : build-and-push] STEP 2/10: WORKDIR /app
+[buildah : build-and-push] --> 5626c513db9
+[buildah : build-and-push] STEP 3/10: COPY requirements.txt .
+[buildah : build-and-push] --> bfd5acd65e4
+[buildah : build-and-push] STEP 4/10: RUN python -m pip install -U pip wheel &&     pip install -r requirements.txt
+[buildah : build-and-push] Requirement already satisfied: pip in /usr/local/lib/python3.9/site-packages (23.0.1)
+[buildah : build-and-push] Collecting pip
+[buildah : build-and-push]   Downloading pip-26.0.1-py3-none-any.whl (1.8 MB)
+[buildah : build-and-push]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 850.0 kB/s eta 0:00:00
+[buildah : build-and-push] Requirement already satisfied: wheel in /usr/local/lib/python3.9/site-packages (0.45.1)
+[buildah : build-and-push] Collecting wheel
+[buildah : build-and-push]   Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+[buildah : build-and-push] Collecting packaging>=24.0
+[buildah : build-and-push]   Downloading packaging-26.3-py3-none-any.whl (129 kB)
+[buildah : build-and-push]      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 130.0/130.0 kB 4.9 MB/s eta 0:00:00
+[buildah : build-and-push] Installing collected packages: pip, packaging, wheel
+[buildah : build-and-push]   Attempting uninstall: pip
+[buildah : build-and-push]     Found existing installation: pip 23.0.1
+[buildah : build-and-push]     Uninstalling pip-23.0.1:
+[buildah : build-and-push]       Successfully uninstalled pip-23.0.1
+[buildah : build-and-push]   Attempting uninstall: wheel
+[buildah : build-and-push]     Found existing installation: wheel 0.45.1
+[buildah : build-and-push]     Uninstalling wheel-0.45.1:
+[buildah : build-and-push]       Successfully uninstalled wheel-0.45.1
+[buildah : build-and-push] Successfully installed packaging-26.3 pip-26.0.1 wheel-0.48.0
+[buildah : build-and-push] WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+[buildah : build-and-push] Collecting Werkzeug==2.1.2 (from -r requirements.txt (line 2))
+[buildah : build-and-push]   Downloading Werkzeug-2.1.2-py3-none-any.whl.metadata (4.4 kB)
+[buildah : build-and-push] Collecting Flask==2.1.2 (from -r requirements.txt (line 5))
+[buildah : build-and-push]   Downloading Flask-2.1.2-py3-none-any.whl.metadata (3.9 kB)
+[buildah : build-and-push] Collecting Flask-Cors==3.0.10 (from -r requirements.txt (line 6))
+[buildah : build-and-push]   Downloading Flask_Cors-3.0.10-py2.py3-none-any.whl.metadata (5.4 kB)
+[buildah : build-and-push] Collecting flask-talisman==1.0.0 (from -r requirements.txt (line 7))
+[buildah : build-and-push]   Downloading flask_talisman-1.0.0-py2.py3-none-any.whl.metadata (18 kB)
+[buildah : build-and-push] Collecting python-dotenv==0.20.0 (from -r requirements.txt (line 8))
+[buildah : build-and-push]   Downloading python_dotenv-0.20.0-py3-none-any.whl.metadata (19 kB)
+[buildah : build-and-push] Collecting gunicorn==20.1.0 (from -r requirements.txt (line 11))
+[buildah : build-and-push]   Downloading gunicorn-20.1.0-py3-none-any.whl.metadata (3.8 kB)
+[buildah : build-and-push] Collecting honcho==1.1.0 (from -r requirements.txt (line 12))
+[buildah : build-and-push]   Downloading honcho-1.1.0-py2.py3-none-any.whl.metadata (3.4 kB)
+[buildah : build-and-push] Collecting pylint==2.14.0 (from -r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading pylint-2.14.0-py3-none-any.whl.metadata (9.6 kB)
+[buildah : build-and-push] Collecting flake8==4.0.1 (from -r requirements.txt (line 16))
+[buildah : build-and-push]   Downloading flake8-4.0.1-py2.py3-none-any.whl.metadata (4.0 kB)
+[buildah : build-and-push] Collecting black==22.3.0 (from -r requirements.txt (line 17))
+[buildah : build-and-push]   Downloading black-22.3.0-py3-none-any.whl.metadata (45 kB)
+[buildah : build-and-push] Collecting nose==1.3.7 (from -r requirements.txt (line 20))
+[buildah : build-and-push]   Downloading nose-1.3.7-py3-none-any.whl.metadata (1.7 kB)
+[buildah : build-and-push] Collecting pinocchio==0.4.3 (from -r requirements.txt (line 21))
+[buildah : build-and-push]   Downloading pinocchio-0.4.3-py3-none-any.whl.metadata (975 bytes)
+[buildah : build-and-push] Collecting coverage==6.3.2 (from -r requirements.txt (line 22))
+[buildah : build-and-push]   Downloading coverage-6.3.2-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (7.7 kB)
+[buildah : build-and-push] Collecting httpie==3.2.1 (from -r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading httpie-3.2.1-py3-none-any.whl.metadata (7.1 kB)
+[buildah : build-and-push] Collecting Jinja2>=3.0 (from Flask==2.1.2->-r requirements.txt (line 5))
+[buildah : build-and-push]   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+[buildah : build-and-push] Collecting itsdangerous>=2.0 (from Flask==2.1.2->-r requirements.txt (line 5))
+[buildah : build-and-push]   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+[buildah : build-and-push] Collecting click>=8.0 (from Flask==2.1.2->-r requirements.txt (line 5))
+[buildah : build-and-push]   Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+[buildah : build-and-push] Collecting importlib-metadata>=3.6.0 (from Flask==2.1.2->-r requirements.txt (line 5))
+[buildah : build-and-push]   Downloading importlib_metadata-8.7.1-py3-none-any.whl.metadata (4.7 kB)
+[buildah : build-and-push] Collecting Six (from Flask-Cors==3.0.10->-r requirements.txt (line 6))
+[buildah : build-and-push]   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+[buildah : build-and-push] Requirement already satisfied: setuptools>=3.0 in /usr/local/lib/python3.9/site-packages (from gunicorn==20.1.0->-r requirements.txt (line 11)) (79.0.1)
+[buildah : build-and-push] Collecting dill>=0.2 (from pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+[buildah : build-and-push] Collecting platformdirs>=2.2.0 (from pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading platformdirs-4.4.0-py3-none-any.whl.metadata (12 kB)
+[buildah : build-and-push] Collecting astroid<=2.12.0-dev0,>=2.11.5 (from pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading astroid-2.11.7-py3-none-any.whl.metadata (4.7 kB)
+[buildah : build-and-push] Collecting isort<6,>=4.2.5 (from pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading isort-5.13.2-py3-none-any.whl.metadata (12 kB)
+[buildah : build-and-push] Collecting mccabe<0.8,>=0.6 (from pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+[buildah : build-and-push] Collecting tomlkit>=0.10.1 (from pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+[buildah : build-and-push] Collecting typing-extensions>=3.10.0 (from pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+[buildah : build-and-push] Collecting tomli>=1.1.0 (from pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading tomli-2.5.0-py3-none-any.whl.metadata (10 kB)
+[buildah : build-and-push] Collecting mccabe<0.8,>=0.6 (from pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading mccabe-0.6.1-py2.py3-none-any.whl.metadata (4.3 kB)
+[buildah : build-and-push] Collecting pycodestyle<2.9.0,>=2.8.0 (from flake8==4.0.1->-r requirements.txt (line 16))
+[buildah : build-and-push]   Downloading pycodestyle-2.8.0-py2.py3-none-any.whl.metadata (31 kB)
+[buildah : build-and-push] Collecting pyflakes<2.5.0,>=2.4.0 (from flake8==4.0.1->-r requirements.txt (line 16))
+[buildah : build-and-push]   Downloading pyflakes-2.4.0-py2.py3-none-any.whl.metadata (3.9 kB)
+[buildah : build-and-push] Collecting pathspec>=0.9.0 (from black==22.3.0->-r requirements.txt (line 17))
+[buildah : build-and-push]   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+[buildah : build-and-push] Collecting mypy-extensions>=0.4.3 (from black==22.3.0->-r requirements.txt (line 17))
+[buildah : build-and-push]   Downloading mypy_extensions-1.1.0-py3-none-any.whl.metadata (1.1 kB)
+[buildah : build-and-push] Collecting colorama (from pinocchio==0.4.3->-r requirements.txt (line 21))
+[buildah : build-and-push]   Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+[buildah : build-and-push] Requirement already satisfied: pip in /usr/local/lib/python3.9/site-packages (from httpie==3.2.1->-r requirements.txt (line 25)) (26.0.1)
+[buildah : build-and-push] Collecting charset-normalizer>=2.0.0 (from httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading charset_normalizer-3.5.3-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (43 kB)
+[buildah : build-and-push] Collecting defusedxml>=0.6.0 (from httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+[buildah : build-and-push] Collecting requests>=2.22.0 (from requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+[buildah : build-and-push] Collecting Pygments>=2.5.2 (from httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+[buildah : build-and-push] Collecting requests-toolbelt>=0.9.1 (from httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+[buildah : build-and-push] Collecting multidict>=4.7.0 (from httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading multidict-6.7.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (5.3 kB)
+[buildah : build-and-push] Collecting rich>=9.10.0 (from httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+[buildah : build-and-push] Collecting lazy-object-proxy>=1.4.0 (from astroid<=2.12.0-dev0,>=2.11.5->pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading lazy_object_proxy-1.12.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (5.1 kB)
+[buildah : build-and-push] Collecting wrapt<2,>=1.11 (from astroid<=2.12.0-dev0,>=2.11.5->pylint==2.14.0->-r requirements.txt (line 15))
+[buildah : build-and-push]   Downloading wrapt-1.17.3-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (6.4 kB)
+[buildah : build-and-push] Collecting zipp>=3.20 (from importlib-metadata>=3.6.0->Flask==2.1.2->-r requirements.txt (line 5))
+[buildah : build-and-push]   Downloading zipp-3.23.1-py3-none-any.whl.metadata (3.6 kB)
+[buildah : build-and-push] Collecting MarkupSafe>=2.0 (from Jinja2>=3.0->Flask==2.1.2->-r requirements.txt (line 5))
+[buildah : build-and-push]   Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.7 kB)
+[buildah : build-and-push] Collecting idna<4,>=2.5 (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+[buildah : build-and-push] Collecting urllib3<3,>=1.21.1 (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
+[buildah : build-and-push] Collecting certifi>=2017.4.17 (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+[buildah : build-and-push] Collecting PySocks!=1.5.7,>=1.5.6 (from requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading PySocks-1.7.1-py3-none-any.whl.metadata (13 kB)
+[buildah : build-and-push] Collecting markdown-it-py>=2.2.0 (from rich>=9.10.0->httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading markdown_it_py-3.0.0-py3-none-any.whl.metadata (6.9 kB)
+[buildah : build-and-push] Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=9.10.0->httpie==3.2.1->-r requirements.txt (line 25))
+[buildah : build-and-push]   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+[buildah : build-and-push] Downloading Werkzeug-2.1.2-py3-none-any.whl (224 kB)
+[buildah : build-and-push] Downloading Flask-2.1.2-py3-none-any.whl (95 kB)
+[buildah : build-and-push] Downloading Flask_Cors-3.0.10-py2.py3-none-any.whl (14 kB)
+[buildah : build-and-push] Downloading flask_talisman-1.0.0-py2.py3-none-any.whl (18 kB)
+[buildah : build-and-push] Downloading python_dotenv-0.20.0-py3-none-any.whl (17 kB)
+[buildah : build-and-push] Downloading gunicorn-20.1.0-py3-none-any.whl (79 kB)
+[buildah : build-and-push] Downloading honcho-1.1.0-py2.py3-none-any.whl (21 kB)
+[buildah : build-and-push] Downloading pylint-2.14.0-py3-none-any.whl (485 kB)
+[buildah : build-and-push] Downloading flake8-4.0.1-py2.py3-none-any.whl (64 kB)
+[buildah : build-and-push] Downloading black-22.3.0-py3-none-any.whl (153 kB)
+[buildah : build-and-push] Downloading nose-1.3.7-py3-none-any.whl (154 kB)
+[buildah : build-and-push] Downloading pinocchio-0.4.3-py3-none-any.whl (12 kB)
+[buildah : build-and-push] Downloading coverage-6.3.2-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (211 kB)
+[buildah : build-and-push] Downloading httpie-3.2.1-py3-none-any.whl (124 kB)
+[buildah : build-and-push] Downloading astroid-2.11.7-py3-none-any.whl (251 kB)
+[buildah : build-and-push] Downloading isort-5.13.2-py3-none-any.whl (92 kB)
+[buildah : build-and-push] Downloading mccabe-0.6.1-py2.py3-none-any.whl (8.6 kB)
+[buildah : build-and-push] Downloading pycodestyle-2.8.0-py2.py3-none-any.whl (42 kB)
+[buildah : build-and-push] Downloading pyflakes-2.4.0-py2.py3-none-any.whl (69 kB)
+[buildah : build-and-push] Downloading wrapt-1.17.3-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (82 kB)
+[buildah : build-and-push] Downloading charset_normalizer-3.5.3-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (247 kB)
+[buildah : build-and-push] Downloading click-8.1.8-py3-none-any.whl (98 kB)
+[buildah : build-and-push] Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+[buildah : build-and-push] Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+[buildah : build-and-push] Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+[buildah : build-and-push] Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+[buildah : build-and-push] Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+[buildah : build-and-push] Downloading lazy_object_proxy-1.12.0-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (66 kB)
+[buildah : build-and-push] Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (21 kB)
+[buildah : build-and-push] Downloading multidict-6.7.1-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (240 kB)
+[buildah : build-and-push] Downloading mypy_extensions-1.1.0-py3-none-any.whl (5.0 kB)
+[buildah : build-and-push] Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+[buildah : build-and-push] Downloading platformdirs-4.4.0-py3-none-any.whl (18 kB)
+[buildah : build-and-push] Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+[buildah : build-and-push]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 499.7 kB/s  0:00:02
+[buildah : build-and-push] Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+[buildah : build-and-push] Downloading idna-3.20-py3-none-any.whl (69 kB)
+[buildah : build-and-push] Downloading urllib3-2.6.3-py3-none-any.whl (131 kB)
+[buildah : build-and-push] Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+[buildah : build-and-push] Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+[buildah : build-and-push] Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
+[buildah : build-and-push] Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+[buildah : build-and-push] Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+[buildah : build-and-push] Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+[buildah : build-and-push] Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+[buildah : build-and-push] Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+[buildah : build-and-push] Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+[buildah : build-and-push] Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
+[buildah : build-and-push] Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+[buildah : build-and-push] Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+[buildah : build-and-push] Installing collected packages: nose, mccabe, honcho, flask-talisman, zipp, wrapt, Werkzeug, urllib3, typing-extensions, tomlkit, tomli, Six, python-dotenv, PySocks, Pygments, pyflakes, pycodestyle, platformdirs, pathspec, mypy-extensions, mdurl, MarkupSafe, lazy-object-proxy, itsdangerous, isort, idna, gunicorn, dill, defusedxml, coverage, colorama, click, charset-normalizer, certifi, requests, pinocchio, multidict, markdown-it-py, Jinja2, importlib-metadata, flake8, black, astroid, rich, requests-toolbelt, pylint, Flask, httpie, Flask-Cors
+[buildah : build-and-push] 
+[buildah : build-and-push] Successfully installed Flask-2.1.2 Flask-Cors-3.0.10 Jinja2-3.1.6 MarkupSafe-3.0.4 PySocks-1.7.1 Pygments-2.21.0 Six-1.17.0 Werkzeug-2.1.2 astroid-2.11.7 black-22.3.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.1.8 colorama-0.4.6 coverage-6.3.2 defusedxml-0.7.1 dill-0.4.1 flake8-4.0.1 flask-talisman-1.0.0 gunicorn-20.1.0 honcho-1.1.0 httpie-3.2.1 idna-3.20 importlib-metadata-8.7.1 isort-5.13.2 itsdangerous-2.2.0 lazy-object-proxy-1.12.0 markdown-it-py-3.0.0 mccabe-0.6.1 mdurl-0.1.2 multidict-6.7.1 mypy-extensions-1.1.0 nose-1.3.7 pathspec-1.1.1 pinocchio-0.4.3 platformdirs-4.4.0 pycodestyle-2.8.0 pyflakes-2.4.0 pylint-2.14.0 python-dotenv-0.20.0 requests-2.32.5 requests-toolbelt-1.0.0 rich-15.0.0 tomli-2.5.0 tomlkit-0.15.3 typing-extensions-4.16.0 urllib3-2.6.3 wrapt-1.17.3 zipp-3.23.1
+[buildah : build-and-push] WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[buildah : build-and-push] --> eda9769ebdd
+[buildah : build-and-push] STEP 5/10: COPY service ./service
+[buildah : build-and-push] --> c87ee37f639
+[buildah : build-and-push] STEP 6/10: RUN useradd -m -r service &&     chown -R service:service /app
+[buildah : build-and-push] --> 0f63a8341c0
+[buildah : build-and-push] STEP 7/10: USER service
+[buildah : build-and-push] --> b50c4111bb7
+[buildah : build-and-push] STEP 8/10: ENV PORT 8000
+[buildah : build-and-push] --> 9a706dbda3f
+[buildah : build-and-push] STEP 9/10: EXPOSE $PORT
+[buildah : build-and-push] --> 63c1706e94e
+[buildah : build-and-push] STEP 10/10: CMD ["gunicorn", "service:app", "--bind", "0.0.0.0:8000"]
+[buildah : build-and-push] COMMIT registry.default.svc.cluster.local:5000/counter-api:1.0.0
+[buildah : build-and-push] --> e4000199c9d
+[buildah : build-and-push] Successfully tagged registry.default.svc.cluster.local:5000/counter-api:1.0.0
+[buildah : build-and-push] e4000199c9daf87cc071d752d4f7eecac44fa6d10ca6eed868315a5507d47fd1
+[buildah : build-and-push] Getting image source signatures
+[buildah : build-and-push] Copying blob sha256:27fee45b64c8d2c2727dd221c60b4c37e5ff35fcf66186fe243ae2bf9c603a39
+[buildah : build-and-push] Copying blob sha256:5ff148291bfa27d06b9563e176910722c2e916bdeb1b81fd55c348a1c75a9361
+[buildah : build-and-push] Copying blob sha256:27d9a8093fcd2e7fb4043c9dffa1f6b3d2a022f490d5c3d04448152d8cdc2603
+[buildah : build-and-push] Copying blob sha256:472e8307d021486a4ff9e8547d5a876ce7107432a6c376d8d32d09a12f8d4330
+[buildah : build-and-push] Copying blob sha256:f58e59ccb60089acca8752959bdef9c385271b8fb0cb0d065579c44bb072cc00
+[buildah : build-and-push] Copying blob sha256:11cbbb1f1eab3c04064c8f36c53c5cc7a119a64eb29fa67b7aba3f0bb6e7e132
+[buildah : build-and-push] Copying blob sha256:6fc11ad28d70ca0e330b605ea51427c55259eaf4ca2d2c475fa3f3cbd5493b22
+[buildah : build-and-push] Copying blob sha256:14f1cba941a140f78e5032e8b4ca9a04d7a7d70e1f448fea7c4b28fc777d2af9
+[buildah : build-and-push] Copying config sha256:e4000199c9daf87cc071d752d4f7eecac44fa6d10ca6eed868315a5507d47fd1
+[buildah : build-and-push] Writing manifest to image destination
+[buildah : build-and-push] Storing signatures
+
+[deploy : deploy] deployment.apps/counter-api created
+[deploy : deploy] service/counter-api created
+[deploy : deploy] Waiting for deployment "counter-api" rollout to finish: 0 of 2 updated replicas are available...
+[deploy : deploy] Waiting for deployment "counter-api" rollout to finish: 1 of 2 updated replicas are available...
+[deploy : deploy] deployment "counter-api" successfully rolled out
+
