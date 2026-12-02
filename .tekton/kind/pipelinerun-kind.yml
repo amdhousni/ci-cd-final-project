@@ -6,7 +6,8 @@ metadata:
   labels:
     app: counter-api
 spec:
-  serviceAccountName: tekton-deployer
+  taskRunTemplate:
+    serviceAccountName: tekton-deployer
   pipelineRef:
     name: counter-api-kind
   params:

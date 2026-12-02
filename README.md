@@ -1,37 +1,41 @@
-# ci-cd-final-project — Hit Counter Service
+# DevOps Capstone — Account REST API Service
 
 [![CI/CD Pipeline](https://github.com/amdhousni/ci-cd-final-project/actions/workflows/workflow.yml/badge.svg?branch=main)](https://github.com/amdhousni/ci-cd-final-project/actions/workflows/workflow.yml)
 
 ## Project name
 
-**ci-cd-final-project** — CI/CD pipeline for the *Counter API* (Hit Counter Service).
+**DevOps Capstone** — CI/CD pipeline for the **Account REST API Service**.
 
 This project is the final project of the Coursera course **CI/CD Tools and Practices**
-(IBM Skills Network). It takes a small Python/Flask REST microservice and builds a
-complete delivery pipeline around it: linting and unit testing with **GitHub Actions**,
-then building and deploying the container image with **Tekton / OpenShift Pipelines**
-on an OpenShift cluster.
+(IBM Skills Network). It takes a Python/Flask REST microservice and builds a complete
+delivery pipeline around it: linting and unit testing with **GitHub Actions**, then
+building, pushing and deploying the container image with **Tekton / OpenShift Pipelines**
+on Kubernetes.
 
 ## Application
 
-The service is a simple hit-counter REST API written with Flask:
+The service is an accounts REST API written with Flask. It stores accounts in memory and
+exposes the following routes:
 
-| Method | Route             | Description                          |
-| ------ | ----------------- | ------------------------------------ |
-| GET    | `/`               | Service information                  |
-| GET    | `/health`         | Health check (`{"status": "OK"}`)    |
-| GET    | `/counters`       | List all counters                    |
-| POST   | `/counters/<name>`| Create a counter                     |
-| GET    | `/counters/<name>`| Read one counter                     |
-| PUT    | `/counters/<name>`| Increment a counter                  |
-| DELETE | `/counters/<name>`| Delete a counter                     |
+| Method | Route            | Description                                       |
+| ------ | ---------------- | ------------------------------------------------- |
+| GET    | `/`              | Service information (`Account REST API Service`)  |
+| GET    | `/health`        | Health check (`{"status": "OK"}`)                 |
+| GET    | `/accounts`      | List all accounts                                 |
+| POST   | `/accounts`      | Create an account                                 |
+| GET    | `/accounts/<id>` | Read one account                                  |
+| PUT    | `/accounts/<id>` | Update one account                                |
+| DELETE | `/accounts/<id>` | Delete one account                                |
 
-The application listens on port **8000**.
+Security headers (CSP, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`)
+are added by **Flask-Talisman**, and **Flask-CORS** enables the storefront origin.
+
+The application listens on port **8000** (`PORT` environment variable).
 
 ## Continuous Integration — GitHub Actions
 
 The workflow `.github/workflows/workflow.yml` runs on every push and pull request to
-`main` and performs:
+`main`:
 
 1. **Checkout** of the repository
 2. **Set up Python 3.9**
@@ -39,20 +43,21 @@ The workflow `.github/workflows/workflow.yml` runs on every push and pull reques
 4. **Lint with flake8** (`flake8 service tests`)
 5. **Run unit tests with nose** (`nosetests -v --with-spec --spec-color`)
 
-## Continuous Deployment — OpenShift Pipelines (Tekton)
+## Continuous Deployment — Tekton Pipelines
 
-The tasks in `.tekton/tasks.yml` are wired into the OpenShift Pipeline
-`oc-pipelines-oc-final`, which runs the following steps in order:
+`.tekton/pipeline.yml` defines the pipeline `oc-pipelines-oc-final`; the tasks live in
+`.tekton/tasks.yml`:
 
 `cleanup` → `git-clone` → `flake8` → `nose` → `buildah` → `openshift-client (deploy)`
 
-- **cleanup** — clears the shared workspace before a new run
-- **git-clone** — clones this repository into the pipeline workspace
-- **flake8** — static analysis of the service and test code
-- **nose** — unit tests of the REST API
-- **buildah** — builds the container image and pushes it to the internal registry
-- **openshift-client** — applies the Kubernetes/OpenShift manifests and rolls out the
-  new image to the cluster
+A runnable variant for a local Kubernetes cluster is provided in `.tekton/kind/`
+(`pipeline-kind.yml`, `tasks-kind.yml`, `pipelinerun-kind.yml`, `deployment-kind.yml`,
+`rbac.yml`); its pipeline run log is stored in `docs/pipelinerun.txt`.
+
+## Evidence
+
+The `docs/` folder holds the pipeline evidence captured from real runs: REST calls,
+container build, deployment, security tests and the Tekton pipeline run log.
 
 ## Project structure
 
@@ -60,18 +65,20 @@ The tasks in `.tekton/tasks.yml` are wired into the OpenShift Pipeline
 .
 ├── .github/workflows/workflow.yml   # GitHub Actions CI pipeline
 ├── .tekton/pipeline.yml             # OpenShift Pipeline oc-pipelines-oc-final
-├── .tekton/tasks.yml                # Tekton tasks for the OpenShift CD pipeline
+├── .tekton/tasks.yml                # Tekton tasks for the CD pipeline
+├── .tekton/kind/                    # Runnable pipeline for a local cluster
 ├── deploy/                          # PVC, Deployment, Service and Route manifests
 ├── bin/setup.sh                     # Lab environment bootstrap
-├── service/                         # Flask counter API
-│   ├── __init__.py
-│   ├── routes.py
-│   └── common/
-├── tests/test_routes.py             # Unit tests run by nose
+├── service/
+│   ├── __init__.py                  # Flask app, Talisman, CORS
+│   ├── models.py                    # Account model and collection
+│   ├── routes.py                    # REST API routes
+│   └── common/                      # status codes and logging
+├── tests/test_routes.py             # Model and REST API tests run by nose
 ├── Dockerfile
 ├── Procfile
 ├── requirements.txt
-└── setup.cfg                        # nose, coverage and flake8 configuration
+└── setup.cfg                        # nose, coverage, flake8 and pylint configuration
 ```
 
 ## Run locally
@@ -85,8 +92,8 @@ pip install -r requirements.txt
 flake8 service tests
 nosetests -v --with-spec --spec-color
 
-# run the service on port 8000
-honcho start
+# run the service
+gunicorn service:app --bind 0.0.0.0:8000
 ```
 
 ## License

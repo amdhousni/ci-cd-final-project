@@ -1,9 +1,4 @@
 $ curl -s http://localhost:8080/
 
-{"message":"Hit Counter Service","status":200,"url":"http://localhost:8080/counters","version":"1.0.0"}
-
-
-$ curl -s http://localhost:8080/counters
-
-[{"counter":0,"name":"smoke"}]
+{"name":"Account REST API Service","version":"1.0"}
 
