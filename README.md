@@ -2,6 +2,9 @@
 
 [![CI/CD Pipeline](https://github.com/amdhousni/ci-cd-final-project/actions/workflows/workflow.yml/badge.svg?branch=main)](https://github.com/amdhousni/ci-cd-final-project/actions/workflows/workflow.yml)
 
+**Build status: passing** — the latest GitHub Actions run on `main` is green
+(`CI/CD Pipeline`, run [46861608628](https://github.com/amdhousni/ci-cd-final-project/actions/runs/46861608628)).
+
 ## Project name
 
 **DevOps Capstone** — CI/CD pipeline for the **Account REST API Service**.
