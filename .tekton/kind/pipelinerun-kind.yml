@@ -1,0 +1,27 @@
+---
+apiVersion: tekton.dev/v1
+kind: PipelineRun
+metadata:
+  generateName: counter-api-kind-run-
+  labels:
+    app: counter-api
+spec:
+  serviceAccountName: tekton-deployer
+  pipelineRef:
+    name: counter-api-kind
+  params:
+    - name: repo-url
+      value: https://github.com/amdhousni/ci-cd-final-project.git
+    - name: revision
+      value: main
+    - name: image
+      value: registry.default.svc.cluster.local:5000/counter-api:1.0.0
+  workspaces:
+    - name: pipeline-workspace
+      volumeClaimTemplate:
+        spec:
+          accessModes:
+            - ReadWriteOnce
+          resources:
+            requests:
+              storage: 1Gi

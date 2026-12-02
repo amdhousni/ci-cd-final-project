@@ -1,0 +1,57 @@
+---
+# ---------------------------------------------------------------------------
+# Tasks used by the runnable PipelineRun "counter-api-kind-pipelinerun".
+# Same stages as .tekton/tasks.yml, adapted to a local Kubernetes cluster:
+#   - buildah pushes to the in-cluster registry over plain HTTP
+#   - kubectl-deploy replaces openshift-client
+# ---------------------------------------------------------------------------
+apiVersion: tekton.dev/v1
+kind: Task
+metadata:
+  name: buildah-kind
+spec:
+  description: Builds the container image with Buildah and pushes it to the local registry.
+  params:
+    - name: image
+      description: Fully qualified image name to build and push
+      type: string
+  workspaces:
+    - name: source
+  steps:
+    - name: build-and-push
+      image: quay.io/buildah/stable:v1.29.0
+      workingDir: $(workspaces.source.path)
+      securityContext:
+        privileged: true
+      script: |
+        #!/bin/bash
+        set -e
+        buildah bud --format docker --layers -t "$(params.image)" .
+        buildah push --tls-verify=false "$(params.image)"
+---
+apiVersion: tekton.dev/v1
+kind: Task
+metadata:
+  name: kubectl-deploy
+spec:
+  description: Deploys the application to the cluster and waits for the rollout.
+  params:
+    - name: manifest
+      description: Path of the Kubernetes manifest to apply
+      type: string
+      default: deploy/deployment.yml
+    - name: image
+      description: Image that will be deployed
+      type: string
+  workspaces:
+    - name: source
+  steps:
+    - name: deploy
+      image: bitnami/kubectl:1.29
+      workingDir: $(workspaces.source.path)
+      script: |
+        #!/bin/bash
+        set -e
+        kubectl apply -f "$(params.manifest)"
+        kubectl set image deployment/counter-api counter-api="$(params.image)"
+        kubectl rollout status deployment/counter-api --timeout=180s
