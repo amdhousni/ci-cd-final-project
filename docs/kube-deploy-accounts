@@ -1,57 +1,22 @@
 $ kubectl get deployment,pods,replicasets,service -o wide
-NAME                          READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS    IMAGES              SELECTOR
-deployment.apps/counter-api   2/2     2            2           10s   counter-api   counter-api:1.0.0   app=counter-api
+NAME          READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS    IMAGES                                                      SELECTOR
+counter-api   2/2     2            2           31s   counter-api   registry.default.svc.cluster.local:5000/counter-api:1.0.0   app=counter-api
 
-NAME                               READY   STATUS    RESTARTS   AGE   IP           NODE                     NOMINATED NODE   READINESS GATES
-pod/counter-api-85bd44d95d-2xcvg   1/1     Running   0          10s   10.244.0.5   capstone-control-plane   <none>           <none>
-pod/counter-api-85bd44d95d-rfzwd   1/1     Running   0          10s   10.244.0.6   capstone-control-plane   <none>           <none>
+NAME                                       READY   STATUS      RESTARTS   AGE     IP            NODE                            NOMINATED NODE   READINESS GATES
+counter-api-864d6cf5c5-2xnkr               1/1     Running     0          31s     10.244.0.22   capstone-tekton-control-plane   <none>           <none>
+counter-api-864d6cf5c5-5bfff               1/1     Running     0          31s     10.244.0.21   capstone-tekton-control-plane   <none>           <none>
+counter-api-kind-run-s4ff7-buildah-pod     0/1     Completed   0          5m41s   10.244.0.19   capstone-tekton-control-plane   <none>           <none>
+counter-api-kind-run-s4ff7-cleanup-pod     0/1     Completed   0          10m     10.244.0.14   capstone-tekton-control-plane   <none>           <none>
+counter-api-kind-run-s4ff7-deploy-pod      0/1     Completed   0          94s     10.244.0.20   capstone-tekton-control-plane   <none>           <none>
+counter-api-kind-run-s4ff7-flake8-pod      0/1     Completed   0          7m44s   10.244.0.17   capstone-tekton-control-plane   <none>           <none>
+counter-api-kind-run-s4ff7-git-clone-pod   0/1     Completed   0          8m8s    10.244.0.16   capstone-tekton-control-plane   <none>           <none>
+counter-api-kind-run-s4ff7-nose-pod        0/1     Completed   0          7m30s   10.244.0.18   capstone-tekton-control-plane   <none>           <none>
 
-NAME                                     DESIRED   CURRENT   READY   AGE   CONTAINERS    IMAGES              SELECTOR
-replicaset.apps/counter-api-85bd44d95d   2         2         2       10s   counter-api   counter-api:1.0.0   app=counter-api,pod-template-hash=85bd44d95d
+NAME                     DESIRED   CURRENT   READY   AGE   CONTAINERS    IMAGES                                                      SELECTOR
+counter-api-864d6cf5c5   2         2         2       31s   counter-api   registry.default.svc.cluster.local:5000/counter-api:1.0.0   app=counter-api,pod-template-hash=864d6cf5c5
 
-NAME                  TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE   SELECTOR
-service/counter-api   ClusterIP   10.96.177.165   <none>        8000/TCP   10s   app=counter-api
-service/kubernetes    ClusterIP   10.96.0.1       <none>        443/TCP    33s   <none>
-
-$ kubectl describe deployment counter-api | head -40
-Name:                   counter-api
-Namespace:              default
-CreationTimestamp:      Wed, 02 Dec 2026 07:56:46 +0700
-Labels:                 app=counter-api
-Annotations:            deployment.kubernetes.io/revision: 1
-Selector:               app=counter-api
-Replicas:               2 desired | 2 updated | 2 total | 2 available | 0 unavailable
-StrategyType:           RollingUpdate
-MinReadySeconds:        0
-RollingUpdateStrategy:  25% max unavailable, 25% max surge
-Pod Template:
-  Labels:  app=counter-api
-  Containers:
-   counter-api:
-    Image:         counter-api:1.0.0
-    Port:          <none>
-    Host Port:     <none>
-    Environment:   <none>
-    Mounts:        <none>
-  Volumes:         <none>
-  Node-Selectors:  <none>
-  Tolerations:     <none>
-Conditions:
-  Type           Status  Reason
-  ----           ------  ------
-  Available      True    MinimumReplicasAvailable
-  Progressing    True    NewReplicaSetAvailable
-OldReplicaSets:  <none>
-NewReplicaSet:   counter-api-85bd44d95d (2/2 replicas created)
-Events:
-  Type    Reason             Age   From                   Message
-  ----    ------             ----  ----                   -------
-  Normal  ScalingReplicaSet  10s   deployment-controller  Scaled up replica set counter-api-85bd44d95d from 0 to 2
-
-$ kubectl get endpoints counter-api
-Warning: v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice
-NAME          ENDPOINTS                         AGE
-counter-api   10.244.0.5:8000,10.244.0.6:8000   10s
+NAME          TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE   SELECTOR
+counter-api   ClusterIP   10.96.116.110   <none>        8000/TCP   31s   app=counter-api
 
 $ kubectl rollout status deployment/counter-api
 deployment "counter-api" successfully rolled out

@@ -1,10 +1,10 @@
-$ gh run view 46783887259
+$ gh run view 46861608628
 
-✓ main CI/CD Pipeline · 46783887259
-Triggered via push about 8 hours ago
+✓ main CI/CD Pipeline · 46861608628
+Triggered via push about 2 minutes ago
 
 JOBS
-✓ Lint and Test in 22s (ID 143128758732)
+✓ Lint and Test in 26s (ID 143392076115)
 
 ANNOTATIONS
 ! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
@@ -12,7 +12,7 @@ Lint and Test: .github#2
 
 
 
-$ gh api repos/amdhousni/ci-cd-final-project/actions/runs/46783887259/jobs
+$ gh api repos/amdhousni/ci-cd-final-project/actions/runs/46861608628/jobs
 Job: Lint and Test — completed/success
   ✓ 1. Set up job — success
   ✓ 2. Checkout code — success
@@ -24,404 +24,420 @@ Job: Lint and Test — completed/success
   ✓ 12. Post Checkout code — success
   ✓ 13. Complete job — success
 
-$ gh run view 46783887259 --log
-Lint and Test	UNKNOWN STEP	﻿2026-12-02T01:02:01.5590574Z Current runner version: '2.338.2'
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5622131Z ##[group]Runner Image Provisioner
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5623117Z Hosted Compute Agent
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5623714Z Version: 20261111.635
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5624433Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5625191Z Build Date: 2026-11-11T01:49:01Z
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5625874Z Worker ID: {6c002fc9-0ada-453e-8337-45f7c3fe7649}
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5626653Z Region: eastus2
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5627204Z Cloud: Azure
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5627765Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5629448Z ##[group]Operating System
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5630052Z Ubuntu
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5630625Z 22.04.5
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5631402Z LTS
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5631908Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5632516Z ##[group]Runner Image
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5633140Z Image: ubuntu-22.04
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5633742Z Version: 20261122.372.1
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5634959Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261122.372/images/ubuntu/Ubuntu2204-Readme.md
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5636462Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261122.372
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5637372Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5638566Z ##[group]GITHUB_TOKEN Permissions
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5641126Z Contents: read
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5641770Z Metadata: read
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5642330Z Packages: read
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5643320Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5645454Z Secret source: Actions
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5646388Z Cache mode: write
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.5647381Z Prepare workflow directory
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.6061042Z Prepare all required actions
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.6166087Z Getting action download info
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:01.9771618Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.0739432Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.3658223Z Complete job name: Lint and Test
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4480704Z ##[group]Run actions/checkout@v4
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4482085Z with:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4482719Z   repository: amdhousni/ci-cd-final-project
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4487138Z   token: ***
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4487764Z   ssh-strict: true
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4488340Z   ssh-user: git
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4488995Z   persist-credentials: true
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4489768Z   clean: true
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4490343Z   sparse-checkout-cone-mode: true
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4491209Z   fetch-depth: 1
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4491787Z   fetch-tags: false
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4492367Z   show-progress: true
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4492970Z   lfs: false
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4493522Z   submodules: false
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4494147Z   set-safe-directory: true
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4494783Z   allow-unsafe-pr-checkout: false
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.4495734Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6804495Z Syncing repository: amdhousni/ci-cd-final-project
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6807710Z ##[group]Getting Git version info
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6809821Z Working directory is '/home/runner/work/ci-cd-final-project/ci-cd-final-project'
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6812294Z [command]/usr/bin/git version
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6837783Z git version 2.56.1
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6902525Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6911445Z Temporarily overriding HOME='/home/runner/work/_temp/559de01f-e7c6-446d-bf54-c663f946004b' before making global git config changes
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6913418Z Adding repository directory to the temporary git global config as a safe directory
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6914972Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ci-cd-final-project/ci-cd-final-project
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6953326Z Deleting the contents of '/home/runner/work/ci-cd-final-project/ci-cd-final-project'
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6957140Z ##[group]Initializing the repository
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.6960545Z [command]/usr/bin/git init /home/runner/work/ci-cd-final-project/ci-cd-final-project
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7046518Z hint: Using 'master' as the name for the initial branch. This default branch name
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7048843Z hint: will change to "main" in Git 3.0. To configure the initial branch name
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7050425Z hint: to use in all of your new repositories, which will suppress this warning,
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7051891Z hint: call:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7052807Z hint:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7053742Z hint: 	git config --global init.defaultBranch <name>
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7056823Z hint:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7057949Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7059597Z hint: 'development'. The just-created branch can be renamed via this command:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7061049Z hint:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7061911Z hint: 	git branch -m <name>
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7062835Z hint:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7063987Z hint: Disable this message with "git config set advice.defaultBranchName false"
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7065899Z Initialized empty Git repository in /home/runner/work/ci-cd-final-project/ci-cd-final-project/.git/
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7069049Z [command]/usr/bin/git remote add origin https://github.com/amdhousni/ci-cd-final-project
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7103276Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7104827Z ##[group]Disabling automatic garbage collection
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7106032Z [command]/usr/bin/git config --local gc.auto 0
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7137273Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7138258Z ##[group]Setting up auth
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7145639Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7182333Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7536106Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7569213Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7782001Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.7816057Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.8010446Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.8051515Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.8053140Z ##[group]Fetching the repository
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:02.8061562Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +12ea75fc70db7e704d50cc1bc3236eb9e387b6aa:refs/remotes/origin/main
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1181538Z From https://github.com/amdhousni/ci-cd-final-project
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1184096Z  * [new ref]         12ea75fc70db7e704d50cc1bc3236eb9e387b6aa -> origin/main
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1189225Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1191654Z ##[group]Determining the checkout info
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1193995Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1195481Z [command]/usr/bin/git sparse-checkout disable
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1244172Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1276345Z ##[group]Checking out the ref
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1279485Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1441057Z Switched to a new branch 'main'
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1442572Z branch 'main' set up to track 'origin/main'.
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1447156Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1479677Z [command]/usr/bin/git log -1 --format=%H
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1501742Z 12ea75fc70db7e704d50cc1bc3236eb9e387b6aa
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1912523Z ##[group]Run actions/setup-python@v5
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1913835Z with:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1914803Z   python-version: 3.9
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1915926Z   check-latest: false
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1925771Z   token: ***
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1927013Z   update-environment: true
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1928263Z   allow-prereleases: false
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1929555Z   freethreaded: false
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.1930616Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.3395599Z ##[group]Installed versions
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.3512953Z Version 3.9 was not found in the local cache
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.3654478Z (node:2029) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.3658978Z (Use `node --trace-deprecation ...` to show where the warning was created)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.8740346Z Version 3.9 is available for downloading
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:03.8743357Z Download from "https://github.com/actions/python-versions/releases/download/3.9.25-19039189640/python-3.9.25-linux-22.04-x64.tar.gz"
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:04.6222654Z Extract downloaded archive
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:04.6378182Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/9b61d316-bd0e-4f36-ae88-5dcb750fe8dd -f /home/runner/work/_temp/5513435a-cb8a-4676-84f6-81d4386e73b5
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:06.1549125Z Execute installation script
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:06.1638808Z Check if Python hostedtoolcache folder exist...
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:06.1639756Z Create Python 3.9.25 folder
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:06.1655579Z Copy Python binaries to hostedtoolcache folder
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:06.4389805Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:06.4425175Z Upgrading pip...
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:08.4512429Z Looking in links: /tmp/tmpvjszw84g
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:08.4519011Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (79.0.1)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:08.4520967Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (23.0.1)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:09.6952656Z Collecting pip
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:09.8075922Z Downloading pip-26.0.1-py3-none-any.whl (1.8 MB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:09.9823081Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 10.5 MB/s eta 0:00:00
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:09.9824100Z 
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.0334361Z Installing collected packages: pip
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.0335007Z Attempting uninstall: pip
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.0340978Z Found existing installation: pip 23.0.1
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.1519103Z Uninstalling pip-23.0.1:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.1575994Z Successfully uninstalled pip-23.0.1
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.9028107Z Successfully installed pip-26.0.1
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.9673105Z Create complete file
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.9734407Z Successfully set up CPython (3.9.25)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.9735026Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.9885674Z ##[group]Run python -m pip install --upgrade pip
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.9886298Z ^[[36;1mpython -m pip install --upgrade pip^[[0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:10.9886792Z ^[[36;1mpip install -r requirements.txt^[[0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:11.0059366Z shell: /usr/bin/bash -e {0}
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:11.0059838Z env:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:11.0060278Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:11.0061268Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:11.0061900Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:11.0062413Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:11.0062893Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:11.0063399Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:11.0063843Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:11.3075469Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (26.0.1)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.0477068Z Collecting Werkzeug==2.1.2 (from -r requirements.txt (line 2))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.1483653Z   Downloading Werkzeug-2.1.2-py3-none-any.whl.metadata (4.4 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.1766644Z Collecting Flask==2.1.2 (from -r requirements.txt (line 5))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.1939942Z   Downloading Flask-2.1.2-py3-none-any.whl.metadata (3.9 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.2223864Z Collecting Flask-Cors==3.0.10 (from -r requirements.txt (line 6))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.2413577Z   Downloading Flask_Cors-3.0.10-py2.py3-none-any.whl.metadata (5.4 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.2697395Z Collecting flask-talisman==1.0.0 (from -r requirements.txt (line 7))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.2864248Z   Downloading flask_talisman-1.0.0-py2.py3-none-any.whl.metadata (18 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.3192471Z Collecting python-dotenv==0.20.0 (from -r requirements.txt (line 8))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.3480065Z   Downloading python_dotenv-0.20.0-py3-none-any.whl.metadata (19 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.3777801Z Collecting gunicorn==20.1.0 (from -r requirements.txt (line 11))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.3977896Z   Downloading gunicorn-20.1.0-py3-none-any.whl.metadata (3.8 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.4229717Z Collecting honcho==1.1.0 (from -r requirements.txt (line 12))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.4416737Z   Downloading honcho-1.1.0-py2.py3-none-any.whl.metadata (3.4 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.4865929Z Collecting pylint==2.14.0 (from -r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.5035715Z   Downloading pylint-2.14.0-py3-none-any.whl.metadata (9.6 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.5356419Z Collecting flake8==4.0.1 (from -r requirements.txt (line 16))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.5535479Z   Downloading flake8-4.0.1-py2.py3-none-any.whl.metadata (4.0 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.6331895Z Collecting black==22.3.0 (from -r requirements.txt (line 17))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.6506598Z   Downloading black-22.3.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (45 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.6890425Z Collecting nose==1.3.7 (from -r requirements.txt (line 20))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.7055322Z   Downloading nose-1.3.7-py3-none-any.whl.metadata (1.7 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.7382333Z Collecting pinocchio==0.4.3 (from -r requirements.txt (line 21))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:12.7559698Z   Downloading pinocchio-0.4.3-py3-none-any.whl.metadata (975 bytes)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.2411815Z Collecting coverage==6.3.2 (from -r requirements.txt (line 22))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.2590680Z   Downloading coverage-6.3.2-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.7 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.2972272Z Collecting httpie==3.2.1 (from -r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.3156510Z   Downloading httpie-3.2.1-py3-none-any.whl.metadata (7.1 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.3470509Z Collecting Jinja2>=3.0 (from Flask==2.1.2->-r requirements.txt (line 5))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.3630353Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.4017605Z Collecting itsdangerous>=2.0 (from Flask==2.1.2->-r requirements.txt (line 5))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.4185378Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.4502605Z Collecting click>=8.0 (from Flask==2.1.2->-r requirements.txt (line 5))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.4662423Z   Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.5036014Z Collecting importlib-metadata>=3.6.0 (from Flask==2.1.2->-r requirements.txt (line 5))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.5218747Z   Downloading importlib_metadata-8.7.1-py3-none-any.whl.metadata (4.7 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.5499925Z Collecting Six (from Flask-Cors==3.0.10->-r requirements.txt (line 6))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.5666390Z   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.5712544Z Requirement already satisfied: setuptools>=3.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from gunicorn==20.1.0->-r requirements.txt (line 11)) (79.0.1)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.5921360Z Collecting dill>=0.2 (from pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.6093509Z   Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.6451234Z Collecting platformdirs>=2.2.0 (from pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.6617122Z   Downloading platformdirs-4.4.0-py3-none-any.whl.metadata (12 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.7043645Z Collecting astroid<=2.12.0-dev0,>=2.11.5 (from pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.7262661Z   Downloading astroid-2.11.7-py3-none-any.whl.metadata (4.7 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.7794399Z Collecting isort<6,>=4.2.5 (from pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.7966720Z   Downloading isort-5.13.2-py3-none-any.whl.metadata (12 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.8184907Z Collecting mccabe<0.8,>=0.6 (from pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.8348191Z   Downloading mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.8618552Z Collecting tomlkit>=0.10.1 (from pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.8801994Z   Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.9089848Z Collecting typing-extensions>=3.10.0 (from pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.9266110Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.9648272Z Collecting tomli>=1.1.0 (from pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.9824701Z   Downloading tomli-2.5.0-py3-none-any.whl.metadata (10 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:13.9875697Z Collecting mccabe<0.8,>=0.6 (from pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.0037160Z   Downloading mccabe-0.6.1-py2.py3-none-any.whl.metadata (4.3 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.0290695Z Collecting pycodestyle<2.9.0,>=2.8.0 (from flake8==4.0.1->-r requirements.txt (line 16))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.0463065Z   Downloading pycodestyle-2.8.0-py2.py3-none-any.whl.metadata (31 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.0729942Z Collecting pyflakes<2.5.0,>=2.4.0 (from flake8==4.0.1->-r requirements.txt (line 16))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.0902151Z   Downloading pyflakes-2.4.0-py2.py3-none-any.whl.metadata (3.9 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.1233150Z Collecting pathspec>=0.9.0 (from black==22.3.0->-r requirements.txt (line 17))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.1404214Z   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.1630910Z Collecting mypy-extensions>=0.4.3 (from black==22.3.0->-r requirements.txt (line 17))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.1789357Z   Downloading mypy_extensions-1.1.0-py3-none-any.whl.metadata (1.1 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.2101448Z Collecting colorama (from pinocchio==0.4.3->-r requirements.txt (line 21))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.2262303Z   Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.2325881Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.1->-r requirements.txt (line 25)) (26.0.1)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.4037481Z Collecting charset-normalizer>=2.0.0 (from httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.4205235Z   Downloading charset_normalizer-3.5.3-cp39-cp39-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.4451957Z Collecting defusedxml>=0.6.0 (from httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.4611760Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.4966356Z Collecting requests>=2.22.0 (from requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.5130234Z   Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.5447663Z Collecting Pygments>=2.5.2 (from httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.5622282Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.5846831Z Collecting requests-toolbelt>=0.9.1 (from httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.6008467Z   Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.9294665Z Collecting multidict>=4.7.0 (from httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.9458449Z   Downloading multidict-6.7.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.3 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:14.9933863Z Collecting rich>=9.10.0 (from httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.0094999Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.0584419Z Collecting lazy-object-proxy>=1.4.0 (from astroid<=2.12.0-dev0,>=2.11.5->pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.0759106Z   Downloading lazy_object_proxy-1.12.0-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.1 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.4942859Z Collecting wrapt<2,>=1.11 (from astroid<=2.12.0-dev0,>=2.11.5->pylint==2.14.0->-r requirements.txt (line 15))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.5119373Z   Downloading wrapt-1.17.3-cp39-cp39-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.4 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.5443959Z Collecting zipp>=3.20 (from importlib-metadata>=3.6.0->Flask==2.1.2->-r requirements.txt (line 5))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.5604075Z   Downloading zipp-3.23.1-py3-none-any.whl.metadata (3.6 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.6321303Z Collecting MarkupSafe>=2.0 (from Jinja2>=3.0->Flask==2.1.2->-r requirements.txt (line 5))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.6498370Z   Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.6887665Z Collecting idna<4,>=2.5 (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.7046584Z   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.7407440Z Collecting urllib3<3,>=1.21.1 (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.7579927Z   Downloading urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.7907071Z Collecting certifi>=2017.4.17 (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.8071409Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.8377850Z Collecting PySocks!=1.5.7,>=1.5.6 (from requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.8540192Z   Downloading PySocks-1.7.1-py3-none-any.whl.metadata (13 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.9009289Z Collecting markdown-it-py>=2.2.0 (from rich>=9.10.0->httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.9174572Z   Downloading markdown_it_py-3.0.0-py3-none-any.whl.metadata (6.9 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.9455905Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=9.10.0->httpie==3.2.1->-r requirements.txt (line 25))
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.9614543Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:15.9942661Z Downloading Werkzeug-2.1.2-py3-none-any.whl (224 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.0323273Z Downloading Flask-2.1.2-py3-none-any.whl (95 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.0510124Z Downloading Flask_Cors-3.0.10-py2.py3-none-any.whl (14 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.0713068Z Downloading flask_talisman-1.0.0-py2.py3-none-any.whl (18 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.0909013Z Downloading python_dotenv-0.20.0-py3-none-any.whl (17 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.1090226Z Downloading gunicorn-20.1.0-py3-none-any.whl (79 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.1323486Z Downloading honcho-1.1.0-py2.py3-none-any.whl (21 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.1519686Z Downloading pylint-2.14.0-py3-none-any.whl (485 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.1899082Z Downloading flake8-4.0.1-py2.py3-none-any.whl (64 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.2097904Z Downloading black-22.3.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.5 MB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.2401848Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 45.3 MB/s  0:00:00
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.2577504Z Downloading nose-1.3.7-py3-none-any.whl (154 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.2807547Z Downloading pinocchio-0.4.3-py3-none-any.whl (12 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.3052660Z Downloading coverage-6.3.2-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (210 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.3432669Z Downloading httpie-3.2.1-py3-none-any.whl (124 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.3644630Z Downloading astroid-2.11.7-py3-none-any.whl (251 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.3845681Z Downloading isort-5.13.2-py3-none-any.whl (92 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.4031992Z Downloading mccabe-0.6.1-py2.py3-none-any.whl (8.6 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.4235756Z Downloading pycodestyle-2.8.0-py2.py3-none-any.whl (42 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.4443032Z Downloading pyflakes-2.4.0-py2.py3-none-any.whl (69 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.4625856Z Downloading wrapt-1.17.3-cp39-cp39-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (81 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.4841956Z Downloading charset_normalizer-3.5.3-cp39-cp39-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (264 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.5045114Z Downloading click-8.1.8-py3-none-any.whl (98 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.5258076Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.5451067Z Downloading dill-0.4.1-py3-none-any.whl (120 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.5639062Z Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.5853166Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.6034445Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.6973687Z Downloading lazy_object_proxy-1.12.0-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (66 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.7167882Z Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.7441490Z Downloading multidict-6.7.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (240 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.7641193Z Downloading mypy_extensions-1.1.0-py3-none-any.whl (5.0 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.7829076Z Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.8013827Z Downloading platformdirs-4.4.0-py3-none-any.whl (18 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.8198264Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.8341656Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 90.8 MB/s  0:00:00
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.8506687Z Downloading requests-2.32.5-py3-none-any.whl (64 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.8694146Z Downloading idna-3.20-py3-none-any.whl (69 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.8899337Z Downloading urllib3-2.6.3-py3-none-any.whl (131 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.9085802Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.9275139Z Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.9453347Z Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.9635224Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:16.9834961Z Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:17.0017460Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:17.0197542Z Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:17.0379029Z Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:17.0559222Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:17.0737369Z Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:17.0921149Z Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:17.1099783Z Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:17.2149120Z Installing collected packages: nose, mccabe, honcho, flask-talisman, zipp, wrapt, Werkzeug, urllib3, typing-extensions, tomlkit, tomli, Six, python-dotenv, PySocks, Pygments, pyflakes, pycodestyle, platformdirs, pathspec, mypy-extensions, mdurl, MarkupSafe, lazy-object-proxy, itsdangerous, isort, idna, gunicorn, dill, defusedxml, coverage, colorama, click, charset-normalizer, certifi, requests, pinocchio, multidict, markdown-it-py, Jinja2, importlib-metadata, flake8, black, astroid, rich, requests-toolbelt, pylint, Flask, httpie, Flask-Cors
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.6066777Z 
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.6125977Z Successfully installed Flask-2.1.2 Flask-Cors-3.0.10 Jinja2-3.1.6 MarkupSafe-3.0.4 PySocks-1.7.1 Pygments-2.21.0 Six-1.17.0 Werkzeug-2.1.2 astroid-2.11.7 black-22.3.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.1.8 colorama-0.4.6 coverage-6.3.2 defusedxml-0.7.1 dill-0.4.1 flake8-4.0.1 flask-talisman-1.0.0 gunicorn-20.1.0 honcho-1.1.0 httpie-3.2.1 idna-3.20 importlib-metadata-8.7.1 isort-5.13.2 itsdangerous-2.2.0 lazy-object-proxy-1.12.0 markdown-it-py-3.0.0 mccabe-0.6.1 mdurl-0.1.2 multidict-6.7.1 mypy-extensions-1.1.0 nose-1.3.7 pathspec-1.1.1 pinocchio-0.4.3 platformdirs-4.4.0 pycodestyle-2.8.0 pyflakes-2.4.0 pylint-2.14.0 python-dotenv-0.20.0 requests-2.32.5 requests-toolbelt-1.0.0 rich-15.0.0 tomli-2.5.0 tomlkit-0.15.3 typing-extensions-4.16.0 urllib3-2.6.3 wrapt-1.17.3 zipp-3.23.1
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9772160Z ##[group]Run # stop the build if there are Python syntax errors or undefined names
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9772819Z ^[[36;1m# stop the build if there are Python syntax errors or undefined names^[[0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9773403Z ^[[36;1mflake8 service tests --count --select=E9,F63,F7,F82 --show-source --statistics^[[0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9773960Z ^[[36;1m# exit-zero treats all errors as warnings^[[0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9774506Z ^[[36;1mflake8 service tests --count --exit-zero --max-complexity=10 --statistics^[[0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9809618Z shell: /usr/bin/bash -e {0}
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9810040Z env:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9810440Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9811053Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9811581Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9812051Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9812717Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9813184Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:19.9813624Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.2154280Z 0
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3822203Z service/routes.py:43:80: E501 line too long (83 > 79 characters)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3823162Z service/routes.py:57:80: E501 line too long (80 > 79 characters)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3824156Z service/routes.py:78:80: E501 line too long (81 > 79 characters)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3825047Z service/routes.py:93:80: E501 line too long (81 > 79 characters)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3826052Z service/__init__.py:18:80: E501 line too long (94 > 79 characters)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3826948Z service/__init__.py:19:80: E501 line too long (80 > 79 characters)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3827876Z service/common/log_handlers.py:34:80: E501 line too long (88 > 79 characters)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3828907Z service/common/error_handlers.py:35:80: E501 line too long (84 > 79 characters)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3830062Z service/common/error_handlers.py:47:80: E501 line too long (86 > 79 characters)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3831121Z 9     E501 line too long (94 > 79 characters)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3831772Z 9
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3997898Z ##[group]Run nosetests -v --with-spec --spec-color
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.3998444Z ^[[36;1mnosetests -v --with-spec --spec-color^[[0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.4033854Z shell: /usr/bin/bash -e {0}
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.4034232Z env:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.4034601Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.4035158Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.4035663Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.4036130Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.4036594Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.4037071Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.4037519Z ##[endgroup]
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.6145778Z nose.config: INFO: Ignoring files matching ['^\\.', '^_', '^setup\\.py$']
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.6443697Z nose.plugins.cover: INFO: Coverage report will include only packages: ['service']
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.7840443Z 
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.7841236Z  REST API Server Tests 
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.7896387Z ^[[1;32m- It should allow the storefront origin through CORS^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.7912206Z ^[[1;32m- It should Create a counter^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.7933992Z ^[[1;32m- It should not Create a duplicate counter^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.7969957Z ^[[1;32m- It should Delete a counter^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.7980566Z ^[[1;32m- It should be healthy^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.7991277Z ^[[1;32m- It should call the index call^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8020682Z ^[[1;32m- It should List counters^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8041519Z ^[[1;32m- It should Read a counter^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8051962Z ^[[1;32m- It should return the Talisman security headers^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8080137Z ^[[1;32m- It should Update a counter^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8092351Z ^[[1;32m- It should not Update a missing counter^[[1;0m
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8345527Z 
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8346389Z Name                             Stmts   Miss  Cover   Missing
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8347265Z --------------------------------------------------------------
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8347896Z service/__init__.py                 12      0   100%
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8348624Z service/common/log_handlers.py      11      1    91%   37
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8349293Z service/common/status.py            45      0   100%
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8349855Z service/routes.py                   48      0   100%
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8350391Z --------------------------------------------------------------
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8351227Z TOTAL                              116      1    99%
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8351934Z ----------------------------------------------------------------------
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8352510Z Ran 11 tests in 0.145s
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8352716Z 
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8352952Z OK
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8353087Z 
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:20.8886414Z Post job cleanup.
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.0113254Z (node:2127) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.0114101Z (Use `node --trace-deprecation ...` to show where the warning was created)
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.0272465Z Post job cleanup.
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1191774Z [command]/usr/bin/git version
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1233850Z git version 2.56.1
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1262387Z Temporarily overriding HOME='/home/runner/work/_temp/62cee850-a94f-4520-8929-1fef397981f4' before making global git config changes
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1264156Z Adding repository directory to the temporary git global config as a safe directory
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1267169Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ci-cd-final-project/ci-cd-final-project
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1305383Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1336799Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1567038Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1590144Z http.https://github.com/.extraheader
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1601309Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1640434Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1939733Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.1983778Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.2454063Z Cleaning up orphan processes
-Lint and Test	UNKNOWN STEP	2026-12-02T01:02:21.2759114Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+$ gh run view 46861608628 --log
+Lint and Test	Set up job	﻿2026-12-02T10:29:04.0250388Z Current runner version: '2.338.2'
+Lint and Test	Set up job	2026-12-02T10:29:04.0277522Z ##[group]Runner Image Provisioner
+Lint and Test	Set up job	2026-12-02T10:29:04.0278547Z Hosted Compute Agent
+Lint and Test	Set up job	2026-12-02T10:29:04.0279282Z Version: 20261111.635
+Lint and Test	Set up job	2026-12-02T10:29:04.0279998Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Lint and Test	Set up job	2026-12-02T10:29:04.0280778Z Build Date: 2026-11-11T01:49:01Z
+Lint and Test	Set up job	2026-12-02T10:29:04.0281589Z Worker ID: {4818a804-58b9-468a-8389-fa7a7e1907fd}
+Lint and Test	Set up job	2026-12-02T10:29:04.0282360Z Region: westus
+Lint and Test	Set up job	2026-12-02T10:29:04.0282947Z Cloud: Azure
+Lint and Test	Set up job	2026-12-02T10:29:04.0283609Z ##[endgroup]
+Lint and Test	Set up job	2026-12-02T10:29:04.0285131Z ##[group]Operating System
+Lint and Test	Set up job	2026-12-02T10:29:04.0285978Z Ubuntu
+Lint and Test	Set up job	2026-12-02T10:29:04.0286563Z 22.04.5
+Lint and Test	Set up job	2026-12-02T10:29:04.0287117Z LTS
+Lint and Test	Set up job	2026-12-02T10:29:04.0288068Z ##[endgroup]
+Lint and Test	Set up job	2026-12-02T10:29:04.0288709Z ##[group]Runner Image
+Lint and Test	Set up job	2026-12-02T10:29:04.0289408Z Image: ubuntu-22.04
+Lint and Test	Set up job	2026-12-02T10:29:04.0290047Z Version: 20261122.372.1
+Lint and Test	Set up job	2026-12-02T10:29:04.0291174Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261122.372/images/ubuntu/Ubuntu2204-Readme.md
+Lint and Test	Set up job	2026-12-02T10:29:04.0293143Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261122.372
+Lint and Test	Set up job	2026-12-02T10:29:04.0294258Z ##[endgroup]
+Lint and Test	Set up job	2026-12-02T10:29:04.0295589Z ##[group]GITHUB_TOKEN Permissions
+Lint and Test	Set up job	2026-12-02T10:29:04.0298038Z Contents: read
+Lint and Test	Set up job	2026-12-02T10:29:04.0298756Z Metadata: read
+Lint and Test	Set up job	2026-12-02T10:29:04.0299398Z Packages: read
+Lint and Test	Set up job	2026-12-02T10:29:04.0300434Z ##[endgroup]
+Lint and Test	Set up job	2026-12-02T10:29:04.0302579Z Secret source: Actions
+Lint and Test	Set up job	2026-12-02T10:29:04.0303684Z Cache mode: write
+Lint and Test	Set up job	2026-12-02T10:29:04.0304427Z Prepare workflow directory
+Lint and Test	Set up job	2026-12-02T10:29:04.0649284Z Prepare all required actions
+Lint and Test	Set up job	2026-12-02T10:29:04.0757994Z Getting action download info
+Lint and Test	Set up job	2026-12-02T10:29:04.5792900Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Lint and Test	Set up job	2026-12-02T10:29:04.7116327Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+Lint and Test	Set up job	2026-12-02T10:29:04.9476727Z Complete job name: Lint and Test
+Lint and Test	Checkout code	﻿2026-12-02T10:29:05.0377978Z ##[group]Run actions/checkout@v4
+Lint and Test	Checkout code	2026-12-02T10:29:05.0379318Z with:
+Lint and Test	Checkout code	2026-12-02T10:29:05.0379855Z   repository: amdhousni/ci-cd-final-project
+Lint and Test	Checkout code	2026-12-02T10:29:05.0383668Z   token: ***
+Lint and Test	Checkout code	2026-12-02T10:29:05.0384137Z   ssh-strict: true
+Lint and Test	Checkout code	2026-12-02T10:29:05.0384601Z   ssh-user: git
+Lint and Test	Checkout code	2026-12-02T10:29:05.0385074Z   persist-credentials: true
+Lint and Test	Checkout code	2026-12-02T10:29:05.0385586Z   clean: true
+Lint and Test	Checkout code	2026-12-02T10:29:05.0386053Z   sparse-checkout-cone-mode: true
+Lint and Test	Checkout code	2026-12-02T10:29:05.0386594Z   fetch-depth: 1
+Lint and Test	Checkout code	2026-12-02T10:29:05.0387047Z   fetch-tags: false
+Lint and Test	Checkout code	2026-12-02T10:29:05.0387826Z   show-progress: true
+Lint and Test	Checkout code	2026-12-02T10:29:05.0388306Z   lfs: false
+Lint and Test	Checkout code	2026-12-02T10:29:05.0388741Z   submodules: false
+Lint and Test	Checkout code	2026-12-02T10:29:05.0389218Z   set-safe-directory: true
+Lint and Test	Checkout code	2026-12-02T10:29:05.0389745Z   allow-unsafe-pr-checkout: false
+Lint and Test	Checkout code	2026-12-02T10:29:05.0390733Z ##[endgroup]
+Lint and Test	Checkout code	2026-12-02T10:29:05.2992566Z Syncing repository: amdhousni/ci-cd-final-project
+Lint and Test	Checkout code	2026-12-02T10:29:05.2994897Z ##[group]Getting Git version info
+Lint and Test	Checkout code	2026-12-02T10:29:05.2996442Z Working directory is '/home/runner/work/ci-cd-final-project/ci-cd-final-project'
+Lint and Test	Checkout code	2026-12-02T10:29:05.2999096Z [command]/usr/bin/git version
+Lint and Test	Checkout code	2026-12-02T10:29:05.3107657Z git version 2.56.1
+Lint and Test	Checkout code	2026-12-02T10:29:05.3131000Z ##[endgroup]
+Lint and Test	Checkout code	2026-12-02T10:29:05.3148800Z Temporarily overriding HOME='/home/runner/work/_temp/b20323fc-cf51-4aa1-84c5-ed8186438327' before making global git config changes
+Lint and Test	Checkout code	2026-12-02T10:29:05.3151670Z Adding repository directory to the temporary git global config as a safe directory
+Lint and Test	Checkout code	2026-12-02T10:29:05.3155545Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ci-cd-final-project/ci-cd-final-project
+Lint and Test	Checkout code	2026-12-02T10:29:05.3301623Z Deleting the contents of '/home/runner/work/ci-cd-final-project/ci-cd-final-project'
+Lint and Test	Checkout code	2026-12-02T10:29:05.3313515Z ##[group]Initializing the repository
+Lint and Test	Checkout code	2026-12-02T10:29:05.3327686Z [command]/usr/bin/git init /home/runner/work/ci-cd-final-project/ci-cd-final-project
+Lint and Test	Checkout code	2026-12-02T10:29:05.3455709Z hint: Using 'master' as the name for the initial branch. This default branch name
+Lint and Test	Checkout code	2026-12-02T10:29:05.3498987Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Lint and Test	Checkout code	2026-12-02T10:29:05.3501862Z hint: to use in all of your new repositories, which will suppress this warning,
+Lint and Test	Checkout code	2026-12-02T10:29:05.3503737Z hint: call:
+Lint and Test	Checkout code	2026-12-02T10:29:05.3504659Z hint:
+Lint and Test	Checkout code	2026-12-02T10:29:05.3505854Z hint: 	git config --global init.defaultBranch <name>
+Lint and Test	Checkout code	2026-12-02T10:29:05.3507386Z hint:
+Lint and Test	Checkout code	2026-12-02T10:29:05.3508798Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Lint and Test	Checkout code	2026-12-02T10:29:05.3510985Z hint: 'development'. The just-created branch can be renamed via this command:
+Lint and Test	Checkout code	2026-12-02T10:29:05.3512259Z hint:
+Lint and Test	Checkout code	2026-12-02T10:29:05.3512805Z hint: 	git branch -m <name>
+Lint and Test	Checkout code	2026-12-02T10:29:05.3513393Z hint:
+Lint and Test	Checkout code	2026-12-02T10:29:05.3514195Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Lint and Test	Checkout code	2026-12-02T10:29:05.3515653Z Initialized empty Git repository in /home/runner/work/ci-cd-final-project/ci-cd-final-project/.git/
+Lint and Test	Checkout code	2026-12-02T10:29:05.3518528Z [command]/usr/bin/git remote add origin https://github.com/amdhousni/ci-cd-final-project
+Lint and Test	Checkout code	2026-12-02T10:29:05.3559705Z ##[endgroup]
+Lint and Test	Checkout code	2026-12-02T10:29:05.3560713Z ##[group]Disabling automatic garbage collection
+Lint and Test	Checkout code	2026-12-02T10:29:05.3561513Z [command]/usr/bin/git config --local gc.auto 0
+Lint and Test	Checkout code	2026-12-02T10:29:05.3611387Z ##[endgroup]
+Lint and Test	Checkout code	2026-12-02T10:29:05.3612748Z ##[group]Setting up auth
+Lint and Test	Checkout code	2026-12-02T10:29:05.3614089Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Lint and Test	Checkout code	2026-12-02T10:29:05.3658413Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Lint and Test	Checkout code	2026-12-02T10:29:05.4061310Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Lint and Test	Checkout code	2026-12-02T10:29:05.4106357Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Lint and Test	Checkout code	2026-12-02T10:29:05.4378214Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Lint and Test	Checkout code	2026-12-02T10:29:05.4421778Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Lint and Test	Checkout code	2026-12-02T10:29:05.4685136Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Lint and Test	Checkout code	2026-12-02T10:29:05.4730143Z ##[endgroup]
+Lint and Test	Checkout code	2026-12-02T10:29:05.4739075Z ##[group]Fetching the repository
+Lint and Test	Checkout code	2026-12-02T10:29:05.4740701Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +216a7973c1cdebd179938de66e27e29c492a7472:refs/remotes/origin/main
+Lint and Test	Checkout code	2026-12-02T10:29:05.9552195Z From https://github.com/amdhousni/ci-cd-final-project
+Lint and Test	Checkout code	2026-12-02T10:29:05.9553771Z  * [new ref]         216a7973c1cdebd179938de66e27e29c492a7472 -> origin/main
+Lint and Test	Checkout code	2026-12-02T10:29:05.9561777Z ##[endgroup]
+Lint and Test	Checkout code	2026-12-02T10:29:05.9563921Z ##[group]Determining the checkout info
+Lint and Test	Checkout code	2026-12-02T10:29:05.9566341Z ##[endgroup]
+Lint and Test	Checkout code	2026-12-02T10:29:05.9571123Z [command]/usr/bin/git sparse-checkout disable
+Lint and Test	Checkout code	2026-12-02T10:29:05.9624836Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Lint and Test	Checkout code	2026-12-02T10:29:05.9663590Z ##[group]Checking out the ref
+Lint and Test	Checkout code	2026-12-02T10:29:05.9668373Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Lint and Test	Checkout code	2026-12-02T10:29:05.9858209Z Switched to a new branch 'main'
+Lint and Test	Checkout code	2026-12-02T10:29:05.9861151Z branch 'main' set up to track 'origin/main'.
+Lint and Test	Checkout code	2026-12-02T10:29:05.9869181Z ##[endgroup]
+Lint and Test	Checkout code	2026-12-02T10:29:05.9920801Z [command]/usr/bin/git log -1 --format=%H
+Lint and Test	Checkout code	2026-12-02T10:29:05.9955083Z 216a7973c1cdebd179938de66e27e29c492a7472
+Lint and Test	Set up Python 3.9	﻿2026-12-02T10:29:06.0359363Z ##[group]Run actions/setup-python@v5
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.0360664Z with:
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.0361562Z   python-version: 3.9
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.0362608Z   check-latest: false
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.0372336Z   token: ***
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.0373571Z   update-environment: true
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.0374699Z   allow-prereleases: false
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.0375795Z   freethreaded: false
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.0376781Z ##[endgroup]
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.1961334Z ##[group]Installed versions
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.2562131Z Version 3.9 was not found in the local cache
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.2729242Z (node:2052) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:06.2734338Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:07.3480603Z Version 3.9 is available for downloading
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:07.3481446Z Download from "https://github.com/actions/python-versions/releases/download/3.9.25-19039189640/python-3.9.25-linux-22.04-x64.tar.gz"
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:08.0567533Z Extract downloaded archive
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:08.0711112Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/2d8f0117-612f-4bff-a9ee-20981ff6a444 -f /home/runner/work/_temp/14f2be68-7573-4071-bc68-a0cd9eafd321
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:09.4478876Z Execute installation script
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:09.4589451Z Check if Python hostedtoolcache folder exist...
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:09.4590477Z Create Python 3.9.25 folder
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:09.4607367Z Copy Python binaries to hostedtoolcache folder
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:10.0221017Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:10.0271335Z Upgrading pip...
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:12.6648830Z Looking in links: /tmp/tmp3hf_fug6
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:12.6654782Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (79.0.1)
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:12.6658496Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (23.0.1)
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:14.3984799Z Collecting pip
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:14.4399674Z Downloading pip-26.0.1-py3-none-any.whl (1.8 MB)
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:14.4835726Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 44.0 MB/s eta 0:00:00
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:14.4836458Z 
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:14.5453471Z Installing collected packages: pip
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:14.5454121Z Attempting uninstall: pip
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:14.5460974Z Found existing installation: pip 23.0.1
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:14.7362331Z Uninstalling pip-23.0.1:
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:14.7437930Z Successfully uninstalled pip-23.0.1
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:15.6223069Z Successfully installed pip-26.0.1
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:15.6750127Z Create complete file
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:15.6796432Z Successfully set up CPython (3.9.25)
+Lint and Test	Set up Python 3.9	2026-12-02T10:29:15.6798128Z ##[endgroup]
+Lint and Test	Install dependencies	﻿2026-12-02T10:29:15.7003613Z ##[group]Run python -m pip install --upgrade pip
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7004099Z ^[[36;1mpython -m pip install --upgrade pip^[[0m
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7004438Z ^[[36;1mpip install -r requirements.txt^[[0m
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7254336Z shell: /usr/bin/bash -e {0}
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7254687Z env:
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7255047Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7255632Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7256197Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7256701Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7257349Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7257853Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+Lint and Test	Install dependencies	2026-12-02T10:29:15.7258274Z ##[endgroup]
+Lint and Test	Install dependencies	2026-12-02T10:29:16.5775681Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (26.0.1)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.6368466Z Collecting Werkzeug==2.1.2 (from -r requirements.txt (line 2))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.6739851Z   Downloading Werkzeug-2.1.2-py3-none-any.whl.metadata (4.4 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.6919269Z Collecting Flask==2.1.2 (from -r requirements.txt (line 5))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.6965363Z   Downloading Flask-2.1.2-py3-none-any.whl.metadata (3.9 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.7155456Z Collecting Flask-Cors==3.0.10 (from -r requirements.txt (line 6))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.7218110Z   Downloading Flask_Cors-3.0.10-py2.py3-none-any.whl.metadata (5.4 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.7352354Z Collecting flask-talisman==1.0.0 (from -r requirements.txt (line 7))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.7402296Z   Downloading flask_talisman-1.0.0-py2.py3-none-any.whl.metadata (18 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.7575068Z Collecting python-dotenv==0.20.0 (from -r requirements.txt (line 8))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.7713880Z   Downloading python_dotenv-0.20.0-py3-none-any.whl.metadata (19 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.7916037Z Collecting gunicorn==20.1.0 (from -r requirements.txt (line 11))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.7961042Z   Downloading gunicorn-20.1.0-py3-none-any.whl.metadata (3.8 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.8091514Z Collecting honcho==1.1.0 (from -r requirements.txt (line 12))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.8160639Z   Downloading honcho-1.1.0-py2.py3-none-any.whl.metadata (3.4 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.8542000Z Collecting pylint==2.14.0 (from -r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.8591413Z   Downloading pylint-2.14.0-py3-none-any.whl.metadata (9.6 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.8827613Z Collecting flake8==4.0.1 (from -r requirements.txt (line 16))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.8876561Z   Downloading flake8-4.0.1-py2.py3-none-any.whl.metadata (4.0 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.9601794Z Collecting black==22.3.0 (from -r requirements.txt (line 17))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.9655393Z   Downloading black-22.3.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (45 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:17.9851986Z Collecting nose==1.3.7 (from -r requirements.txt (line 20))
+Lint and Test	Install dependencies	2026-12-02T10:29:17.9895856Z   Downloading nose-1.3.7-py3-none-any.whl.metadata (1.7 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.0682907Z Collecting pinocchio==0.4.3 (from -r requirements.txt (line 21))
+Lint and Test	Install dependencies	2026-12-02T10:29:18.1407121Z   Downloading pinocchio-0.4.3-py3-none-any.whl.metadata (975 bytes)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.7691949Z Collecting coverage==6.3.2 (from -r requirements.txt (line 22))
+Lint and Test	Install dependencies	2026-12-02T10:29:18.7741922Z   Downloading coverage-6.3.2-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.7 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.7909363Z Collecting httpie==3.2.1 (from -r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:18.7970944Z   Downloading httpie-3.2.1-py3-none-any.whl.metadata (7.1 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.8204718Z Collecting Jinja2>=3.0 (from Flask==2.1.2->-r requirements.txt (line 5))
+Lint and Test	Install dependencies	2026-12-02T10:29:18.8244871Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.8388004Z Collecting itsdangerous>=2.0 (from Flask==2.1.2->-r requirements.txt (line 5))
+Lint and Test	Install dependencies	2026-12-02T10:29:18.8430444Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.8631200Z Collecting click>=8.0 (from Flask==2.1.2->-r requirements.txt (line 5))
+Lint and Test	Install dependencies	2026-12-02T10:29:18.8669382Z   Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.8989893Z Collecting importlib-metadata>=3.6.0 (from Flask==2.1.2->-r requirements.txt (line 5))
+Lint and Test	Install dependencies	2026-12-02T10:29:18.9024657Z   Downloading importlib_metadata-8.7.1-py3-none-any.whl.metadata (4.7 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.9213890Z Collecting Six (from Flask-Cors==3.0.10->-r requirements.txt (line 6))
+Lint and Test	Install dependencies	2026-12-02T10:29:18.9249204Z   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.9311254Z Requirement already satisfied: setuptools>=3.0 in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from gunicorn==20.1.0->-r requirements.txt (line 11)) (79.0.1)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.9422913Z Collecting dill>=0.2 (from pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:18.9458422Z   Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:18.9736258Z Collecting platformdirs>=2.2.0 (from pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:18.9770580Z   Downloading platformdirs-4.4.0-py3-none-any.whl.metadata (12 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.0164939Z Collecting astroid<=2.12.0-dev0,>=2.11.5 (from pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.0213496Z   Downloading astroid-2.11.7-py3-none-any.whl.metadata (4.7 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.0756099Z Collecting isort<6,>=4.2.5 (from pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.0796664Z   Downloading isort-5.13.2-py3-none-any.whl.metadata (12 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.0940495Z Collecting mccabe<0.8,>=0.6 (from pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.0976815Z   Downloading mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.1179269Z Collecting tomlkit>=0.10.1 (from pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.1217577Z   Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.1415498Z Collecting typing-extensions>=3.10.0 (from pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.1451180Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.1789339Z Collecting tomli>=1.1.0 (from pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.1825074Z   Downloading tomli-2.5.0-py3-none-any.whl.metadata (10 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.1871819Z Collecting mccabe<0.8,>=0.6 (from pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.1915080Z   Downloading mccabe-0.6.1-py2.py3-none-any.whl.metadata (4.3 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2050054Z Collecting pycodestyle<2.9.0,>=2.8.0 (from flake8==4.0.1->-r requirements.txt (line 16))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2094298Z   Downloading pycodestyle-2.8.0-py2.py3-none-any.whl.metadata (31 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2274508Z Collecting pyflakes<2.5.0,>=2.4.0 (from flake8==4.0.1->-r requirements.txt (line 16))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2332756Z   Downloading pyflakes-2.4.0-py2.py3-none-any.whl.metadata (3.9 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2527790Z Collecting pathspec>=0.9.0 (from black==22.3.0->-r requirements.txt (line 17))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2563842Z   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2689012Z Collecting mypy-extensions>=0.4.3 (from black==22.3.0->-r requirements.txt (line 17))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2721479Z   Downloading mypy_extensions-1.1.0-py3-none-any.whl.metadata (1.1 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2883380Z Collecting colorama (from pinocchio==0.4.3->-r requirements.txt (line 21))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2916209Z   Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.2961203Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (from httpie==3.2.1->-r requirements.txt (line 25)) (26.0.1)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.4993250Z Collecting charset-normalizer>=2.0.0 (from httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.5033155Z   Downloading charset_normalizer-3.5.3-cp39-cp39-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.5158344Z Collecting defusedxml>=0.6.0 (from httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.5194336Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.5467505Z Collecting requests>=2.22.0 (from requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.5508833Z   Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.5739234Z Collecting Pygments>=2.5.2 (from httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.5775939Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:19.5895236Z Collecting requests-toolbelt>=0.9.1 (from httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:19.5933699Z   Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.0089877Z Collecting multidict>=4.7.0 (from httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.0141528Z   Downloading multidict-6.7.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.3 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.0557523Z Collecting rich>=9.10.0 (from httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.0597853Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.1088995Z Collecting lazy-object-proxy>=1.4.0 (from astroid<=2.12.0-dev0,>=2.11.5->pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.1141692Z   Downloading lazy_object_proxy-1.12.0-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.1 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.6476271Z Collecting wrapt<2,>=1.11 (from astroid<=2.12.0-dev0,>=2.11.5->pylint==2.14.0->-r requirements.txt (line 15))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.6529319Z   Downloading wrapt-1.17.3-cp39-cp39-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.4 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.6785620Z Collecting zipp>=3.20 (from importlib-metadata>=3.6.0->Flask==2.1.2->-r requirements.txt (line 5))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.6825126Z   Downloading zipp-3.23.1-py3-none-any.whl.metadata (3.6 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.7625474Z Collecting MarkupSafe>=2.0 (from Jinja2>=3.0->Flask==2.1.2->-r requirements.txt (line 5))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.7664980Z   Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.7985293Z Collecting idna<4,>=2.5 (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.8023401Z   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.8308333Z Collecting urllib3<3,>=1.21.1 (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.8343271Z   Downloading urllib3-2.6.3-py3-none-any.whl.metadata (6.9 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.8597601Z Collecting certifi>=2017.4.17 (from requests>=2.22.0->requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.8639227Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.8856478Z Collecting PySocks!=1.5.7,>=1.5.6 (from requests[socks]>=2.22.0->httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.8895011Z   Downloading PySocks-1.7.1-py3-none-any.whl.metadata (13 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9071430Z Collecting markdown-it-py>=2.2.0 (from rich>=9.10.0->httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9106368Z   Downloading markdown_it_py-3.0.0-py3-none-any.whl.metadata (6.9 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9293120Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=9.10.0->httpie==3.2.1->-r requirements.txt (line 25))
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9328645Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9567948Z Downloading Werkzeug-2.1.2-py3-none-any.whl (224 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9657589Z Downloading Flask-2.1.2-py3-none-any.whl (95 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9727928Z Downloading Flask_Cors-3.0.10-py2.py3-none-any.whl (14 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9796878Z Downloading flask_talisman-1.0.0-py2.py3-none-any.whl (18 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9859356Z Downloading python_dotenv-0.20.0-py3-none-any.whl (17 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9922630Z Downloading gunicorn-20.1.0-py3-none-any.whl (79 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:20.9997501Z Downloading honcho-1.1.0-py2.py3-none-any.whl (21 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.0074347Z Downloading pylint-2.14.0-py3-none-any.whl (485 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.0169334Z Downloading flake8-4.0.1-py2.py3-none-any.whl (64 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.0243903Z Downloading black-22.3.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.5 MB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.0354937Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 157.0 MB/s  0:00:00
+Lint and Test	Install dependencies	2026-12-02T10:29:21.0407973Z Downloading nose-1.3.7-py3-none-any.whl (154 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1160545Z Downloading pinocchio-0.4.3-py3-none-any.whl (12 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1241225Z Downloading coverage-6.3.2-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (210 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1319325Z Downloading httpie-3.2.1-py3-none-any.whl (124 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1413754Z Downloading astroid-2.11.7-py3-none-any.whl (251 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1483612Z Downloading isort-5.13.2-py3-none-any.whl (92 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1545859Z Downloading mccabe-0.6.1-py2.py3-none-any.whl (8.6 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1610265Z Downloading pycodestyle-2.8.0-py2.py3-none-any.whl (42 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1679726Z Downloading pyflakes-2.4.0-py2.py3-none-any.whl (69 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1756765Z Downloading wrapt-1.17.3-cp39-cp39-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (81 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1822232Z Downloading charset_normalizer-3.5.3-cp39-cp39-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (264 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1892267Z Downloading click-8.1.8-py3-none-any.whl (98 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.1960841Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2020041Z Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2089425Z Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2150179Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2208079Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2281225Z Downloading lazy_object_proxy-1.12.0-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (66 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2345760Z Downloading markupsafe-3.0.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2434646Z Downloading multidict-6.7.1-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (240 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2499553Z Downloading mypy_extensions-1.1.0-py3-none-any.whl (5.0 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2556477Z Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2613036Z Downloading platformdirs-4.4.0-py3-none-any.whl (18 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2676717Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2775553Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 143.5 MB/s  0:00:00
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2810156Z Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2868936Z Downloading idna-3.20-py3-none-any.whl (69 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.2929598Z Downloading urllib3-2.6.3-py3-none-any.whl (131 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3009534Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3070224Z Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3126707Z Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3186073Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3253658Z Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3409502Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3465365Z Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3520098Z Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3580400Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3639569Z Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3694113Z Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.3750286Z Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Lint and Test	Install dependencies	2026-12-02T10:29:21.5016220Z Installing collected packages: nose, mccabe, honcho, flask-talisman, zipp, wrapt, Werkzeug, urllib3, typing-extensions, tomlkit, tomli, Six, python-dotenv, PySocks, Pygments, pyflakes, pycodestyle, platformdirs, pathspec, mypy-extensions, mdurl, MarkupSafe, lazy-object-proxy, itsdangerous, isort, idna, gunicorn, dill, defusedxml, coverage, colorama, click, charset-normalizer, certifi, requests, pinocchio, multidict, markdown-it-py, Jinja2, importlib-metadata, flake8, black, astroid, rich, requests-toolbelt, pylint, Flask, httpie, Flask-Cors
+Lint and Test	Install dependencies	2026-12-02T10:29:24.4262863Z 
+Lint and Test	Install dependencies	2026-12-02T10:29:24.4350529Z Successfully installed Flask-2.1.2 Flask-Cors-3.0.10 Jinja2-3.1.6 MarkupSafe-3.0.4 PySocks-1.7.1 Pygments-2.21.0 Six-1.17.0 Werkzeug-2.1.2 astroid-2.11.7 black-22.3.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.1.8 colorama-0.4.6 coverage-6.3.2 defusedxml-0.7.1 dill-0.4.1 flake8-4.0.1 flask-talisman-1.0.0 gunicorn-20.1.0 honcho-1.1.0 httpie-3.2.1 idna-3.20 importlib-metadata-8.7.1 isort-5.13.2 itsdangerous-2.2.0 lazy-object-proxy-1.12.0 markdown-it-py-3.0.0 mccabe-0.6.1 mdurl-0.1.2 multidict-6.7.1 mypy-extensions-1.1.0 nose-1.3.7 pathspec-1.1.1 pinocchio-0.4.3 platformdirs-4.4.0 pycodestyle-2.8.0 pyflakes-2.4.0 pylint-2.14.0 python-dotenv-0.20.0 requests-2.32.5 requests-toolbelt-1.0.0 rich-15.0.0 tomli-2.5.0 tomlkit-0.15.3 typing-extensions-4.16.0 urllib3-2.6.3 wrapt-1.17.3 zipp-3.23.1
+Lint and Test	Lint with flake8	﻿2026-12-02T10:29:24.8072830Z ##[group]Run # stop the build if there are Python syntax errors or undefined names
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8073441Z ^[[36;1m# stop the build if there are Python syntax errors or undefined names^[[0m
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8073998Z ^[[36;1mflake8 service tests --count --select=E9,F63,F7,F82 --show-source --statistics^[[0m
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8074476Z ^[[36;1m# exit-zero treats all errors as warnings^[[0m
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8074919Z ^[[36;1mflake8 service tests --count --exit-zero --max-complexity=10 --statistics^[[0m
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8138700Z shell: /usr/bin/bash -e {0}
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8138951Z env:
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8139215Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8139646Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8140070Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8140451Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8140830Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8141244Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+Lint and Test	Lint with flake8	2026-12-02T10:29:24.8141561Z ##[endgroup]
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.1248708Z 0
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3594550Z service/routes.py:64:80: E501 line too long (82 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3595426Z service/routes.py:65:80: E501 line too long (83 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3596162Z service/routes.py:77:80: E501 line too long (89 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3596928Z service/routes.py:90:80: E501 line too long (89 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3597922Z service/__init__.py:18:80: E501 line too long (94 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3598644Z service/__init__.py:19:80: E501 line too long (80 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3599331Z service/models.py:49:80: E501 line too long (84 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3600019Z service/models.py:53:80: E501 line too long (89 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3600699Z service/models.py:70:80: E501 line too long (84 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3601490Z service/common/log_handlers.py:34:80: E501 line too long (88 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3602375Z service/common/error_handlers.py:35:80: E501 line too long (84 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3603248Z service/common/error_handlers.py:47:80: E501 line too long (86 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3604083Z tests/test_routes.py:55:80: E501 line too long (86 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3604825Z tests/test_routes.py:67:80: E501 line too long (81 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3605538Z tests/test_routes.py:108:80: E501 line too long (86 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3606147Z 15    E501 line too long (94 > 79 characters)
+Lint and Test	Lint with flake8	2026-12-02T10:29:25.3606589Z 15
+Lint and Test	Run unit tests with nose	﻿2026-12-02T10:29:25.3780673Z ##[group]Run nosetests -v --with-spec --spec-color
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.3781099Z ^[[36;1mnosetests -v --with-spec --spec-color^[[0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.3842130Z shell: /usr/bin/bash -e {0}
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.3842384Z env:
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.3842667Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.3843123Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.3843560Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.3843942Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.3844323Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.3844914Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.3845243Z ##[endgroup]
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.6417504Z nose.config: INFO: Ignoring files matching ['^\\.', '^_', '^setup\\.py$']
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.6763970Z nose.plugins.cover: INFO: Coverage report will include only packages: ['service']
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8513784Z 
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8514197Z Account Model Tests
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8516411Z ^[[1;32m- It should Add an account to the collection^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8518884Z ^[[1;32m- It should Create an account and assert that it exists^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8520709Z ^[[1;32m- It should Delete an account from the collection^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8523024Z ^[[1;32m- It should not Deserialize a bad payload^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8525047Z ^[[1;32m- It should Read an account from the collection^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8526947Z ^[[1;32m- It should Update an account in the collection^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8528678Z 
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8528901Z Account Service Tests
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8592747Z ^[[1;32m- It should allow the storefront origin through CORS^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8611183Z ^[[1;32m- It should Create a new account^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8626955Z ^[[1;32m- It should not Create an account from a non-object payload^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8672622Z ^[[1;32m- It should Delete an account^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8685499Z ^[[1;32m- It should be healthy^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8699082Z ^[[1;32m- It should call the index call^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8733993Z ^[[1;32m- It should List all accounts^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8761358Z ^[[1;32m- It should Read an account^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8774995Z ^[[1;32m- It should not Read an account that is missing^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8787598Z ^[[1;32m- It should return the Talisman security headers^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8814150Z ^[[1;32m- It should Update an account^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.8828332Z ^[[1;32m- It should not Update an account that is missing^[[1;0m
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9112586Z 
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9113387Z Name                             Stmts   Miss  Cover   Missing
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9114018Z --------------------------------------------------------------
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9114669Z service/__init__.py                 12      0   100%
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9115333Z service/common/log_handlers.py      11      1    91%   37
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9115983Z service/common/status.py            45      0   100%
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9116624Z service/models.py                   61      6    90%   33, 70, 106-109
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9117692Z service/routes.py                   53      2    96%   94-95
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9118324Z --------------------------------------------------------------
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9118757Z TOTAL                              182      9    95%
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9119200Z ----------------------------------------------------------------------
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9119631Z Ran 18 tests in 0.178s
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9119808Z 
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9119921Z OK
+Lint and Test	Run unit tests with nose	2026-12-02T10:29:25.9120062Z 
+Lint and Test	Post Set up Python 3.9	﻿2026-12-02T10:29:25.9540208Z Post job cleanup.
+Lint and Test	Post Set up Python 3.9	2026-12-02T10:29:26.0827862Z (node:2146) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Lint and Test	Post Set up Python 3.9	2026-12-02T10:29:26.0829048Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Lint and Test	Post Checkout code	﻿2026-12-02T10:29:26.1061081Z Post job cleanup.
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2069704Z [command]/usr/bin/git version
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2119727Z git version 2.56.1
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2163099Z Temporarily overriding HOME='/home/runner/work/_temp/61e2b3e5-4c14-4ec2-a882-40d4887dee70' before making global git config changes
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2164552Z Adding repository directory to the temporary git global config as a safe directory
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2170083Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ci-cd-final-project/ci-cd-final-project
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2218271Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2261386Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2621122Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2654205Z http.https://github.com/.extraheader
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2676001Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.2739096Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.3066299Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Lint and Test	Post Checkout code	2026-12-02T10:29:26.3118321Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Lint and Test	Complete job	﻿2026-12-02T10:29:26.3665259Z Cleaning up orphan processes
+Lint and Test	Complete job	2026-12-02T10:29:26.4071397Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,4 +1,2 @@
-$ docker images --format "table {{.Repository}}\t{{.Tag}}\t{{.ID}}\t{{.CreatedAt}}\t{{.Size}}" counter-api
-
 REPOSITORY    TAG       IMAGE ID       CREATED AT                      SIZE
-counter-api   1.0.0     419a211cf9a1   2026-12-02 07:09:07 +0700 +07   308MB
+counter-api   1.0.0     fde46deed126   2026-12-02 17:30:33 +0700 +07   308MB
