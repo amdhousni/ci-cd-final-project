@@ -49,6 +49,20 @@ class CounterTest(TestCase):
         resp = self.app.get("/health")
         self.assertEqual(resp.status_code, status.HTTP_200_OK)
 
+    def test_security_headers(self):
+        """ It should return the Talisman security headers """
+        resp = self.app.get("/health")
+        self.assertEqual(resp.headers.get("X-Frame-Options"), "DENY")
+        self.assertEqual(resp.headers.get("X-Content-Type-Options"), "nosniff")
+
+    def test_cors_policy(self):
+        """ It should allow the storefront origin through CORS """
+        resp = self.app.get(
+            "/health", headers={"Origin": "http://localhost:3000"}
+        )
+        allowed = resp.headers.get("Access-Control-Allow-Origin")
+        self.assertIn(allowed, ["*", "http://localhost:3000"])
+
     def test_create_counters(self):
         """ It should Create a counter """
         name = "foo"

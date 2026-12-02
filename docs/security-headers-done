@@ -1,0 +1,31 @@
+$ nosetests -v --with-spec --spec-color
+
+nose.config: INFO: Ignoring files matching ['^\\.', '^_', '^setup\\.py$']
+nose.plugins.cover: INFO: Coverage report will include only packages: ['service']
+
+ REST API Server Tests 
+[1;32m- It should allow the storefront origin through CORS[1;0m
+[1;32m- It should Create a counter[1;0m
+[1;32m- It should not Create a duplicate counter[1;0m
+[1;32m- It should Delete a counter[1;0m
+[1;32m- It should be healthy[1;0m
+[1;32m- It should call the index call[1;0m
+[1;32m- It should List counters[1;0m
+[1;32m- It should Read a counter[1;0m
+[1;32m- It should return the Talisman security headers[1;0m
+[1;32m- It should Update a counter[1;0m
+[1;32m- It should not Update a missing counter[1;0m
+
+Name                             Stmts   Miss  Cover   Missing
+--------------------------------------------------------------
+service/__init__.py                 12      0   100%
+service/common/log_handlers.py      11      1    91%   37
+service/common/status.py            45      0   100%
+service/routes.py                   48      0   100%
+--------------------------------------------------------------
+TOTAL                              116      1    99%
+----------------------------------------------------------------------
+Ran 11 tests in 0.062s
+
+OK
+

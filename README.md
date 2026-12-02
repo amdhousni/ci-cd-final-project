@@ -1,5 +1,7 @@
 # ci-cd-final-project — Hit Counter Service
 
+[![CI/CD Pipeline](https://github.com/amdhousni/ci-cd-final-project/actions/workflows/workflow.yml/badge.svg?branch=main)](https://github.com/amdhousni/ci-cd-final-project/actions/workflows/workflow.yml)
+
 ## Project name
 
 **ci-cd-final-project** — CI/CD pipeline for the *Counter API* (Hit Counter Service).

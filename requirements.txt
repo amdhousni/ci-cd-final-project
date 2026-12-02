@@ -3,6 +3,8 @@ Werkzeug==2.1.2
 
 # Runtime dependencies
 Flask==2.1.2
+Flask-Cors==3.0.10
+flask-talisman==1.0.0
 python-dotenv==0.20.0
 
 # Runtime tools
